@@ -54,7 +54,7 @@ Terjemahan sintaks `.dc.html`:
 | `src="{{fotoAnak}}"` (default `/_blob/bc2011cf82575261abced6dee6d93b64`) | foto klien kalau ada, kalau tidak `/themes/khitan-hijau-emas/anak-khitan.webp` |
 | `data-props='{"$preview":…}'` | abaikan |
 
-Salin persis semua SVG inline (defs bintang, hati, daun, kembang daisy, cahaya lentera; sudut daun kiri-kanan; lentera; bingkai basmalah bergelombang; pita; bukit + masjid + domba + kembang; tepi awan bergelombang antarbagian; pembatas hati; ikon), `@keyframes`, dan nilai warna. Pertahankan awalan kelas `a1-`.
+Salin persis semua SVG inline (defs bintang, daun, cahaya lentera; sudut daun kiri-kanan; lentera; bingkai lengkung emas; pita; masjid besar dan masjid kecil; bukit hijau + garis emas + semak; tepi awan bergelombang antarbagian; pembatas ikon masjid dan belah ketupat; ikon), `@keyframes`, dan nilai warna. Pertahankan awalan kelas `k1-`.
 
 ## Spesifikasi desain
 
@@ -95,7 +95,7 @@ Tabel `invitations` saat ini khusus pernikahan (`nama_pria`, `nama_wanita`, …)
 
 Tambah factory state `khitan()` dan sesuaikan teks yang masih menganggap pernikahan (judul halaman, deskripsi WhatsApp, file kalender) supaya mengikuti `jenis_acara`.
 
-**Fitur kado opsional:** klien memilih lewat sakelar "Tampilkan bagian kado/amplop digital?" saat mengisi data. Kalau `false`, bagian `#a1-kado` **tidak dirender** (`@if`) dan nomor rekening tidak ada di HTML. Kolom rekening dan alamat kado hanya tampil dan divalidasi kalau sakelar aktif. Kalau aktif tapi salah satunya kosong, sembunyikan kartu yang kosong saja. Rekening memakai data/komponen amplop yang sudah ada di Sunda Biru kalau ada.
+**Fitur kado opsional:** klien memilih lewat sakelar "Tampilkan bagian kado/amplop digital?" saat mengisi data. Kalau `false`, bagian `#k1-kado` **tidak dirender** (`@if`) dan nomor rekening tidak ada di HTML. Kolom rekening dan alamat kado hanya tampil dan divalidasi kalau sakelar aktif. Kalau aktif tapi salah satunya kosong, sembunyikan kartu yang kosong saja. Rekening memakai data/komponen amplop yang sudah ada di Sunda Biru kalau ada.
 
 **Foto:** satu foto opsional (foto anak) lewat `InvitationPhotos`. Ada foto: tampil di cover dan di Ananda; sarankan klien foto berlatar polos terang, dan sediakan pemotong latar atau minimal efek pudar bawah (`mask-image` linear) seperti di desain. Tidak ada: `anak-khitan.webp` di kedua tempat. Teks alt memakai nama anak.
 

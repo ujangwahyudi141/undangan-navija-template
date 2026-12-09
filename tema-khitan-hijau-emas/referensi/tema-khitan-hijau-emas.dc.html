@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Tema Khitan Hijau Emas (versi HP)</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Nunito:wght@400;600;700;800&family=Pacifico&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+.k1{width:390px;background:#FBF6E8;font-family:'Nunito',system-ui,sans-serif;color:#2F3B2C;position:relative;overflow-x:clip}
+.k1 *{box-sizing:border-box}
+.k1 .sec{position:relative;padding:72px 24px;text-align:center}
+.k1 .kick{margin:0;font-size:12px;font-weight:800;letter-spacing:0.2em;text-transform:uppercase;color:#3F6A33}
+.k1 .disp{margin:0;font-family:'Pacifico',cursive;font-weight:400;line-height:1.25;color:#3A6B35}
+.k1 .ar{margin:0;font-family:'Amiri',serif;color:#2B5A2B}
+.k1 .txt{margin:0;font-size:15px;line-height:1.65;color:#4D5A47}
+.k1 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 26px;border-radius:999px;border:0;background:#3A6B35;color:#FFFFFF;font-family:inherit;font-size:15px;font-weight:800;cursor:pointer;white-space:nowrap}
+.k1 .btn-o{background:transparent;color:#2B5A2B;border:1.5px solid #3A6B35}
+.k1 .card{position:relative;background:#FFFDF4;border:1.5px dashed #D9BE72;border-radius:26px;box-shadow:0 8px 22px rgba(110,130,70,0.10)}
+.k1 .row{display:flex;align-items:flex-start;justify-content:center;gap:8px;font-size:15px;line-height:1.5;color:#4D5A47}
+.k1 .row svg{flex-shrink:0;margin-top:2px;color:#3A6B35}
+.k1 .cd{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.k1 .cd div{background:#FFFDF4;border:1.5px dashed #D9BE72;border-radius:22px;padding:14px 4px 10px;display:flex;flex-direction:column;gap:2px}
+.k1 .cd b{font-size:30px;font-weight:800;color:#3A6B35;line-height:1.1}
+.k1 .cd span{font-size:12px;font-weight:700;color:#4D5A47}
+.k1 .stat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;width:100%}
+.k1 .stat div{background:#FFFDF4;border:1.5px dashed #D9BE72;border-radius:20px;padding:12px 6px;display:flex;flex-direction:column;align-items:center;gap:4px}
+.k1 .stat b{font-size:16px;font-weight:800;color:#2F3B2C}
+.k1 .stat span{font-size:12px;color:#4D5A47}
+.k1 .field{width:100%;min-height:48px;border:1.5px solid #E1DCC0;border-radius:16px;background:#FFFFFF;padding:12px 14px;font-family:inherit;font-size:15px;color:#2F3B2C;text-align:left}
+.k1 .lbl{margin:0 0 6px;font-size:14px;font-weight:800;color:#2F3B2C;text-align:left}
+.k1 .gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.k1 .ph{border-radius:22px;background:linear-gradient(135deg,#C3D5A2,#8FAE6B);display:flex;align-items:center;justify-content:center}
+.k1-bimg{display:block;object-fit:cover;object-position:top;-webkit-mask-image:linear-gradient(180deg,#000 72%,transparent 100%);mask-image:linear-gradient(180deg,#000 72%,transparent 100%);transition:transform 6s ease}
+.k1-cvb{position:absolute;z-index:4;left:-12px;top:220px;width:214px;height:471px;animation:k1-float 6s ease-in-out infinite}
+.k1-cvb .k1-bimg{width:100%;height:100%}
+.k1-cv.open .k1-bimg{transform:scale(1.05)}
+.k1-cv.open .k1-lampglow{animation-duration:1.4s}
+.k1-cv.open .k1-tw{animation-duration:1.2s}
+.k1-bwrap{position:sticky;bottom:0;height:0;z-index:20}
+.k1-bnav{position:absolute;left:0;right:0;bottom:0;display:flex;padding:8px 6px calc(10px + env(safe-area-inset-bottom));background:rgba(255,252,244,0.96);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-radius:24px 24px 0 0;box-shadow:0 -8px 22px rgba(90,100,50,0.16);border-top:1.5px dashed #D9BE72;transform:translateY(110%);opacity:0;pointer-events:none;transition:transform .7s cubic-bezier(.2,.8,.2,1) 1s,opacity .5s ease 1s}
+.k1-bnav button{flex:1;border:0;background:none;color:#56624A;display:flex;flex-direction:column;align-items:center;gap:4px;font-family:inherit;font-size:10.5px;font-weight:800;letter-spacing:.02em;padding:4px 0;cursor:pointer;min-height:48px}
+.k1-bnav button span{width:44px;height:28px;border-radius:999px;display:flex;align-items:center;justify-content:center;transition:background .3s}
+.k1-bnav button span svg{width:19px;height:19px}
+.k1-bnav button.on{color:#2B5A2B}
+.k1-bnav button.on span{background:#D9E5C6;color:#2B5A2B}
+.k1-music{position:absolute;right:14px;bottom:92px;width:44px;height:44px;border-radius:999px;border:0;background:#3A6B35;color:#FBF6E8;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(60,80,30,0.28);cursor:pointer;opacity:0;transform:scale(.6);pointer-events:none;transition:opacity .5s ease 1.3s,transform .5s ease 1.3s}
+.k1-bwrap.show .k1-bnav{transform:none;opacity:1;pointer-events:auto}
+.k1-bwrap.show .k1-music{opacity:1;transform:none;pointer-events:auto}
+.k1-music.on svg{animation:k1-spin 4s linear infinite}
+@keyframes k1-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@keyframes k1-swing{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg)}}
+@keyframes k1-glowp{0%,100%{opacity:.5;transform:scale(.92)}50%{opacity:1;transform:scale(1.08)}}
+@keyframes k1-tw{0%,100%{opacity:.25;transform:scale(.6)}50%{opacity:1;transform:scale(1.15)}}
+@keyframes k1-in{from{opacity:0;transform:translateY(16px);filter:blur(4px)}to{opacity:1;transform:none;filter:none}}
+@keyframes k1-drop{from{opacity:0;transform:translateY(-24px)}to{opacity:1;transform:none}}
+@keyframes k1-rise{from{opacity:0;transform:translateY(40px) scale(.97)}to{opacity:1;transform:none}}
+@keyframes k1-pulse{0%{box-shadow:0 0 0 0 rgba(79,107,49,.45)}70%{box-shadow:0 0 0 16px rgba(79,107,49,0)}100%{box-shadow:0 0 0 0 rgba(79,107,49,0)}}
+@keyframes k1-spin{to{transform:rotate(360deg)}}
+@keyframes k1-breeze{0%,100%{transform:rotate(0)}50%{transform:rotate(1.6deg)}}
+@keyframes k1-beat{0%,100%{transform:scale(1)}50%{transform:scale(1.14)}}
+@keyframes k1-bob{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-4px) rotate(1.5deg)}}
+.k1-swing{transform-box:view-box;animation:k1-swing 4s ease-in-out infinite}
+.k1-swing>g{transform-box:fill-box}
+.k1-lampglow{transform-box:fill-box;transform-origin:50% 50%;animation:k1-glowp 3s ease-in-out infinite}
+.k1-tw{transform-box:fill-box;transform-origin:50% 50%;animation:k1-tw 2.6s ease-in-out infinite}
+.k1-drop{animation:k1-drop 1.4s cubic-bezier(.2,.7,.2,1) both}
+.k1-in{animation:k1-in 1.1s cubic-bezier(.2,.7,.2,1) both}
+.k1-breeze{transform-origin:0 0;animation:k1-breeze 7s ease-in-out infinite}
+.k1-breeze-r{transform-origin:100% 0;animation:k1-breeze 7s ease-in-out infinite reverse}
+.k1-bob{transform-origin:50% 100%;animation:k1-bob 3.6s ease-in-out infinite}
+.k1-beat{display:inline-block;animation:k1-beat 1.6s ease-in-out infinite}
+.k1-pulse{animation:k1-pulse 2.2s ease-out infinite}
+@supports (animation-timeline: view()){.k1 .rv{animation:k1-rise linear both;animation-timeline:view();animation-range:entry 5% cover 28%}}
+@media (prefers-reduced-motion: reduce){.k1 *,.k1 *::before{animation:none !important;transition:none !important}}
+</style>
+</helmet>
+<div class="k1">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<path id="k1-star" d="M0 -6 L1.5 -1.5 L6 0 L1.5 1.5 L0 6 L-1.5 1.5 L-6 0 L-1.5 -1.5Z"></path>
+<path id="k1-heart" d="M0 5 C-8 -1 -5 -8 0 -3 C5 -8 8 -1 0 5Z"></path>
+<g id="k1-leaf"><path d="M0 0 C5 -8 18 -9 26 0 C18 9 5 8 0 0Z"></path><path d="M2 0 H22" stroke="rgba(255,255,255,0.45)" stroke-width="0.7" fill="none"></path></g>
+<g id="k1-daisy"><g fill="#FFFFFF" stroke="#EADFC4" stroke-width="0.6"><ellipse cx="0" cy="-5" rx="2.6" ry="4.4"></ellipse><ellipse cx="0" cy="-5" rx="2.6" ry="4.4" transform="rotate(60)"></ellipse><ellipse cx="0" cy="-5" rx="2.6" ry="4.4" transform="rotate(120)"></ellipse><ellipse cx="0" cy="-5" rx="2.6" ry="4.4" transform="rotate(180)"></ellipse><ellipse cx="0" cy="-5" rx="2.6" ry="4.4" transform="rotate(240)"></ellipse><ellipse cx="0" cy="-5" rx="2.6" ry="4.4" transform="rotate(300)"></ellipse></g><circle r="2.4" fill="#C99A3B"></circle></g>
+<radialGradient id="k1-glow"><stop offset="0" stop-color="#FFE7A0" stop-opacity="0.85"></stop><stop offset="1" stop-color="#FFE7A0" stop-opacity="0"></stop></radialGradient>
+<linearGradient id="k1-lampbody" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF4D0"></stop><stop offset="1" stop-color="#EDBE5E"></stop></linearGradient>
+</defs></svg>
+
+<!-- 1. COVER -->
+<section class="{{coverCls}}" style="position: relative; height: 1000px; background: linear-gradient(180deg, #DCEBF2 0, #EEF3EC 190px, #FBF6E8 420px); overflow: hidden">
+<div class="k1-in" style="position: absolute; z-index: 1; left: -48px; top: 262px; opacity: .85; animation-delay: .5s"><div style="transform: scale(.78); transform-origin: 0 0"><svg width="200" height="250" viewBox="0 0 200 250" aria-hidden="true" style="display:block;overflow:visible">
+<rect x="0" y="130" width="22" height="120" fill="#F3EBD0"></rect><path d="M-3 130 C-3 108 25 108 25 130Z" fill="#E4C77A"></path><path d="M11 112 V100" stroke="#C99A3B" stroke-width="1.6"></path>
+<rect x="30" y="120" width="170" height="130" fill="#F3EBD0" stroke="#E3D6A8" stroke-width="1"></rect>
+<path d="M44 124 C44 40 186 40 186 124Z" fill="#E4C77A" stroke="#D2B466" stroke-width="1.2"></path>
+<path d="M115 52 V22" stroke="#C99A3B" stroke-width="2"></path><path d="M123 14 A10 10 0 1 1 114 4 A8 8 0 1 0 123 14Z" fill="#C99A3B"></path>
+<rect x="40" y="124" width="150" height="8" fill="#E8DCB0"></rect>
+<path d="M52 170 V152 a7 7 0 0 1 14 0 V170Z" fill="#D9C78E"></path><path d="M78 170 V152 a7 7 0 0 1 14 0 V170Z" fill="#D9C78E"></path><path d="M104 170 V152 a7 7 0 0 1 14 0 V170Z" fill="#D9C78E"></path><path d="M130 170 V152 a7 7 0 0 1 14 0 V170Z" fill="#D9C78E"></path><path d="M156 170 V152 a7 7 0 0 1 14 0 V170Z" fill="#D9C78E"></path>
+<path d="M60 232 V206 a8 8 0 0 1 16 0 V232Z" fill="#D9C78E"></path><path d="M100 232 V206 a8 8 0 0 1 16 0 V232Z" fill="#D9C78E"></path><path d="M140 232 V206 a8 8 0 0 1 16 0 V232Z" fill="#D9C78E"></path>
+</svg></div></div>
+<div style="position: absolute; z-index: 2; left: 0; top: 0"><svg width="390" height="130" viewBox="0 0 390 130" aria-hidden="true" style="display:block;overflow:visible;"><path d="M-6 128 V70 C30 70 56 54 76 38 C100 18 140 22 168 10 C182 5 190 2 195 0 C200 2 208 5 222 10 C250 22 290 18 314 38 C334 54 360 70 396 70 V128" fill="none" stroke="#C99A3B" stroke-width="3"></path><path d="M-6 128 V70 C30 70 56 54 76 38 C100 18 140 22 168 10 C182 5 190 2 195 0 C200 2 208 5 222 10 C250 22 290 18 314 38 C334 54 360 70 396 70 V128" fill="none" stroke="#F2D48A" stroke-width="1" transform="translate(0 6)"></path></svg></div>
+<div class="k1-breeze" style="position: absolute; z-index: 2; left: 0; top: 0"><svg width="200" height="130" viewBox="0 0 200 130" aria-hidden="true" style="display:block;overflow:visible;"><path d="M-10 -6 Q70 8 130 42" fill="none" stroke="#8FA46F" stroke-width="1.6" stroke-linecap="round"></path><use href="#k1-leaf" fill="#4F8040" opacity="0.9" transform="translate(9.7 -2.2) rotate(-38.1) scale(1.2)"></use><use href="#k1-leaf" fill="#4F8040" opacity="0.9" transform="translate(28.8 2.2) rotate(57) scale(1)"></use><use href="#k1-leaf" fill="#8DB66F" opacity="0.9" transform="translate(47.2 7.3) rotate(-29.8) scale(1.1)"></use><use href="#k1-leaf" fill="#6E9B52" opacity="0.8" transform="translate(47.2 7.3) rotate(66.1) scale(1.1)"></use><use href="#k1-leaf" fill="#B2CF95" opacity="0.9" transform="translate(65 13) rotate(-18.2) scale(1)"></use><use href="#k1-leaf" fill="#4F8040" opacity="0.9" transform="translate(65 13) rotate(77.8) scale(1)"></use><use href="#k1-leaf" fill="#B2CF95" opacity="0.8" transform="translate(82.2 19.3) rotate(-26.1) scale(1)"></use><use href="#k1-leaf" fill="#4F8040" opacity="0.9" transform="translate(82.2 19.3) rotate(63.1) scale(1)"></use><use href="#k1-leaf" fill="#B2CF95" opacity="0.9" transform="translate(98.8 26.2) rotate(-22.9) scale(0.9)"></use><use href="#k1-leaf" fill="#6E9B52" opacity="1" transform="translate(98.8 26.2) rotate(66.1) scale(0.7)"></use><use href="#k1-leaf" fill="#B2CF95" opacity="1" transform="translate(114.7 33.8) rotate(-26.7) scale(0.6)"></use><use href="#k1-leaf" fill="#8DB66F" opacity="0.9" transform="translate(114.7 33.8) rotate(77.5) scale(0.7)"></use><use href="#k1-leaf" fill="#8DB66F" transform="translate(130 42) rotate(29.5) scale(0.8)"></use><path d="M-10 38 Q32 64 66 112" fill="none" stroke="#8FA46F" stroke-width="1.6" stroke-linecap="round"></path><use href="#k1-leaf" fill="#6E9B52" opacity="1" transform="translate(3.8 47.3) rotate(-19.2) scale(1.1)"></use><use href="#k1-leaf" fill="#8DB66F" opacity="0.8" transform="translate(3.8 47.3) rotate(78.6) scale(0.9)"></use><use href="#k1-leaf" fill="#8DB66F" opacity="0.8" transform="translate(17.1 57.8) rotate(-2.1) scale(0.9)"></use><use href="#k1-leaf" fill="#4F8040" opacity="0.8" transform="translate(17.1 57.8) rotate(83.5) scale(1)"></use><use href="#k1-leaf" fill="#8DB66F" opacity="0.8" transform="translate(30 69.5) rotate(4.6) scale(0.8)"></use><use href="#k1-leaf" fill="#8DB66F" opacity="1" transform="translate(30 69.5) rotate(80.4) scale(0.9)"></use><use href="#k1-leaf" fill="#8DB66F" opacity="0.8" transform="translate(42.4 82.4) rotate(-13) scale(0.7)"></use><use href="#k1-leaf" fill="#4F8040" opacity="0.9" transform="translate(42.4 82.4) rotate(89.1) scale(0.8)"></use><use href="#k1-leaf" fill="#6E9B52" opacity="0.9" transform="translate(54.4 96.6) rotate(11.1) scale(0.5)"></use><use href="#k1-leaf" fill="#B2CF95" opacity="0.8" transform="translate(54.4 96.6) rotate(102.7) scale(0.6)"></use><use href="#k1-leaf" fill="#8DB66F" transform="translate(66 112) rotate(54.7) scale(0.7)"></use></svg></div>
+<div class="k1-breeze-r" style="position: absolute; z-index: 2; right: 0; top: 0; width: 200px"><svg width="200" height="130" viewBox="0 0 200 130" aria-hidden="true" style="display:block;overflow:visible;"><path d="M210 -6 Q130 6 64 36" fill="none" stroke="#8FA46F" stroke-width="1.6" stroke-linecap="round"></path><use href="#k1-leaf" fill="#6E9B52" opacity="0.8" transform="translate(190.2 -2.7) rotate(108.7) scale(1.1)"></use><use href="#k1-leaf" fill="#6E9B52" opacity="0.9" transform="translate(190.2 -2.7) rotate(231.7) scale(1.1)"></use><use href="#k1-leaf" fill="#4F8040" opacity="0.8" transform="translate(170.9 1.1) rotate(119) scale(1)"></use><use href="#k1-leaf" fill="#4F8040" opacity="0.9" transform="translate(170.9 1.1) rotate(204.3) scale(1)"></use><use href="#k1-leaf" fill="#6E9B52" opacity="1" transform="translate(152 5.5) rotate(111) scale(1.1)"></use><use href="#k1-leaf" fill="#B2CF95" opacity="0.9" transform="translate(133.5 10.5) rotate(118.1) scale(1)"></use><use href="#k1-leaf" fill="#8DB66F" opacity="0.9" transform="translate(115.5 16) rotate(112.5) scale(0.8)"></use><use href="#k1-leaf" fill="#8DB66F" opacity="1" transform="translate(115.5 16) rotate(198.9) scale(0.9)"></use><use href="#k1-leaf" fill="#B2CF95" opacity="0.9" transform="translate(97.9 22.1) rotate(104.9) scale(0.9)"></use><use href="#k1-leaf" fill="#6E9B52" opacity="0.9" transform="translate(97.9 22.1) rotate(206.9) scale(0.7)"></use><use href="#k1-leaf" fill="#4F8040" opacity="0.9" transform="translate(80.7 28.8) rotate(112.4) scale(0.7)"></use><use href="#k1-leaf" fill="#6E9B52" opacity="0.9" transform="translate(80.7 28.8) rotate(197.6) scale(0.7)"></use><use href="#k1-leaf" fill="#8DB66F" transform="translate(64 36) rotate(155.6) scale(0.8)"></use><path d="M212 44 Q170 62 138 110" fill="none" stroke="#8FA46F" stroke-width="1.6" stroke-linecap="round"></path><use href="#k1-leaf" fill="#4F8040" opacity="0.9" transform="translate(195.6 52.4) rotate(98.5) scale(1)"></use><use href="#k1-leaf" fill="#4F8040" opacity="0.9" transform="translate(195.6 52.4) rotate(190) scale(1)"></use><use href="#k1-leaf" fill="#6E9B52" opacity="0.9" transform="translate(180 63.2) rotate(103.3) scale(0.8)"></use><use href="#k1-leaf" fill="#4F8040" opacity="1" transform="translate(180 63.2) rotate(194.2) scale(0.8)"></use><use href="#k1-leaf" fill="#6E9B52" opacity="1" transform="translate(165.2 76.4) rotate(83) scale(0.6)"></use><use href="#k1-leaf" fill="#B2CF95" opacity="0.9" transform="translate(151.2 92) rotate(180.6) scale(0.6)"></use><use href="#k1-leaf" fill="#8DB66F" transform="translate(138 110) rotate(123.7) scale(0.6)"></use></svg></div>
+<div class="k1-drop" style="position: absolute; z-index: 3; left: 0; top: 0; animation-delay: .3s"><svg width="390" height="300" viewBox="0 0 390 300" aria-hidden="true" style="display:block;overflow:visible;"><g class="k1-swing" style="animation-delay:0s"><g transform="translate(66 -4)"><path d="M0 0 V66" stroke="#C99A3B" stroke-width="1.1"></path><g transform="translate(0 66) scale(0.95)"><circle class="k1-lampglow" cx="0" cy="34" r="40" fill="url(#k1-glow)"></circle><circle cx="0" cy="2" r="3" fill="none" stroke="#C99A3B" stroke-width="1.4"></circle><path d="M-9 13 Q0 1 9 13Z" fill="#C99A3B"></path><rect x="-11" y="13" width="22" height="3.5" rx="1.2" fill="#C99A3B"></rect><path d="M-10 16.5 H10 L14 28 V44 L10 54 H-10 L-14 44 V28Z" fill="url(#k1-lampbody)" stroke="#C99A3B" stroke-width="1.7"></path><path d="M-4.5 16.5 V54 M4.5 16.5 V54 M-14 36 H14" stroke="#C99A3B" stroke-width="1" opacity="0.8"></path><path d="M-10 54 H10 L0 65Z" fill="#C99A3B"></path><path d="M0 65 V75" stroke="#C99A3B" stroke-width="1.4"></path><circle cx="0" cy="76" r="2.2" fill="#C99A3B"></circle></g></g></g><g class="k1-swing" style="animation-delay:-1.6s"><g transform="translate(24 -4)"><path d="M0 0 V150" stroke="#C99A3B" stroke-width="1.1"></path><g transform="translate(0 150) scale(0.78)"><circle class="k1-lampglow" cx="0" cy="34" r="40" fill="url(#k1-glow)"></circle><circle cx="0" cy="2" r="3" fill="none" stroke="#C99A3B" stroke-width="1.4"></circle><path d="M-9 13 Q0 1 9 13Z" fill="#C99A3B"></path><rect x="-11" y="13" width="22" height="3.5" rx="1.2" fill="#C99A3B"></rect><path d="M-10 16.5 H10 L14 28 V44 L10 54 H-10 L-14 44 V28Z" fill="url(#k1-lampbody)" stroke="#C99A3B" stroke-width="1.7"></path><path d="M-4.5 16.5 V54 M4.5 16.5 V54 M-14 36 H14" stroke="#C99A3B" stroke-width="1" opacity="0.8"></path><path d="M-10 54 H10 L0 65Z" fill="#C99A3B"></path><path d="M0 65 V75" stroke="#C99A3B" stroke-width="1.4"></path><circle cx="0" cy="76" r="2.2" fill="#C99A3B"></circle></g></g></g><g class="k1-swing" style="animation-delay:-0.8s"><g transform="translate(340 -4)"><path d="M0 0 V34" stroke="#C99A3B" stroke-width="1.1"></path><g transform="translate(0 34) scale(0.9)"><circle class="k1-lampglow" cx="0" cy="34" r="40" fill="url(#k1-glow)"></circle><circle cx="0" cy="2" r="3" fill="none" stroke="#C99A3B" stroke-width="1.4"></circle><path d="M-9 13 Q0 1 9 13Z" fill="#C99A3B"></path><rect x="-11" y="13" width="22" height="3.5" rx="1.2" fill="#C99A3B"></rect><path d="M-10 16.5 H10 L14 28 V44 L10 54 H-10 L-14 44 V28Z" fill="url(#k1-lampbody)" stroke="#C99A3B" stroke-width="1.7"></path><path d="M-4.5 16.5 V54 M4.5 16.5 V54 M-14 36 H14" stroke="#C99A3B" stroke-width="1" opacity="0.8"></path><path d="M-10 54 H10 L0 65Z" fill="#C99A3B"></path><path d="M0 65 V75" stroke="#C99A3B" stroke-width="1.4"></path><circle cx="0" cy="76" r="2.2" fill="#C99A3B"></circle></g></g></g></svg></div>
+<div style="position: absolute; z-index: 3; left: 0; top: 0"><svg width="390" height="420" viewBox="0 0 390 420" aria-hidden="true" style="display:block;overflow:visible;position:absolute;left:0;top:0"><g transform="translate(150 176) scale(0.8)"><use class="k1-tw" href="#k1-star" fill="#C99A3B" style="animation-delay:0.0s"></use></g><g transform="translate(372 196) scale(0.9)"><use class="k1-tw" href="#k1-star" fill="#C99A3B" style="animation-delay:-0.7s"></use></g><g transform="translate(24 262) scale(0.7)"><use class="k1-tw" href="#k1-star" fill="#C99A3B" style="animation-delay:-1.4s"></use></g><g transform="translate(250 520) scale(0.6)"><use class="k1-tw" href="#k1-star" fill="#C99A3B" style="animation-delay:-2.1s"></use></g><g transform="translate(360 470) scale(0.8)"><use class="k1-tw" href="#k1-star" fill="#C99A3B" style="animation-delay:-2.8s"></use></g><g transform="translate(120 126) scale(0.6)"><use class="k1-tw" href="#k1-star" fill="#C99A3B" style="animation-delay:-3.5s"></use></g><g transform="translate(214 212) scale(0.5)"><use class="k1-tw" href="#k1-star" fill="#C99A3B" style="animation-delay:-4.2s"></use></g></svg></div>
+<p class="ar k1-in" dir="rtl" lang="ar" style="position: absolute; z-index: 4; left: 75px; width: 240px; top: 40px; text-align: center; font-size: 25px; line-height: 1.5; animation-delay: .6s">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيمِ</p>
+<div class="k1-in" style="position: absolute; z-index: 4; left: 100px; top: 98px; animation-delay: .7s"><svg width="190" height="26" viewBox="0 0 190 26" aria-hidden="true" style="display:block;margin:0 auto"><path d="M4 17 H70" stroke="#3A6B35" stroke-width="1.3" stroke-linecap="round"></path><path d="M120 17 H186" stroke="#3A6B35" stroke-width="1.3" stroke-linecap="round"></path><path d="M80 24 V15 h4 V24Z M106 24 V15 h4 V24Z" fill="#3A6B35"></path><rect x="84" y="17" width="22" height="7" fill="#3A6B35"></rect><path d="M86 17 C86 6 104 6 104 17Z" fill="#3A6B35"></path><path d="M95 7 V3" stroke="#3A6B35" stroke-width="1.2"></path></svg></div>
+<p class="k1-in" style="position: absolute; z-index: 4; left: 80px; right: 28px; top: 132px; margin: 0; text-align: center; font-size: 11.5px; font-weight: 700; color: #2F3B2C; animation-delay: .8s">Assalamu’alaikum Warahmatullahi Wabarakatuh</p>
+<p class="k1-in" style="position: absolute; z-index: 4; left: 80px; right: 28px; top: 152px; margin: 0; text-align: center; font-size: 13px; line-height: 1.45; color: #4D5A47; animation-delay: .9s">Dengan penuh rasa syukur kepada Allah SWT, kami mengundang Bapak/Ibu/Saudara/i untuk hadir dalam acara</p>
+<div class="k1-cvb"><img class="k1-bimg" src="{{fotoAnak}}" alt="{{fotoAlt}}" width="214" height="471"></div>
+<p class="disp k1-in" style="position: absolute; z-index: 5; left: 196px; right: 4px; top: 226px; font-size: 40px; line-height: 1.2; text-align: center; animation-delay: 1.1s">Khitanan</p>
+<div class="k1-in" style="position: absolute; z-index: 5; left: 346px; top: 204px; animation-delay: 1.4s"><svg width="50" height="36" viewBox="0 0 50 36" aria-hidden="true" style="display:block;overflow:visible"><path d="M4 28 l10 -10 M20 18 l6 -14 M34 14 l12 -3" stroke="#3A6B35" stroke-width="3" stroke-linecap="round"></path></svg></div>
+<div class="k1-in" style="position: absolute; z-index: 5; left: 184px; top: 280px; transform: scale(.88); transform-origin: 0 0; animation-delay: 1.3s"><svg width="214" height="48" viewBox="0 0 214 48" aria-hidden="true" style="display:block;overflow:visible;"><path d="M0 8 L26 8 L14 24 L26 40 L0 40 L8 24Z" fill="#2F5F2E"></path><path d="M214 8 L188 8 L200 24 L188 40 L214 40 L206 24Z" fill="#2F5F2E"></path><path d="M20 4 H194 V36 H20Z" fill="#3F7338"></path><path d="M20 36 L30 44 V36Z" fill="#244A24"></path><path d="M194 36 L184 44 V36Z" fill="#244A24"></path><path d="M24 8 H190 M24 32 H190" stroke="#7FB070" stroke-width="1" stroke-dasharray="3 3"></path></svg><p style="position: absolute; left: 0; right: 0; top: 11px; margin: 0; text-align: center; font-size: 17px; font-weight: 800; letter-spacing: .03em; color: #FFFFFF">Ananda Kami</p></div>
+<p class="disp k1-in" style="position: absolute; z-index: 5; left: 188px; right: 4px; top: 336px; white-space: nowrap; font-size: 22px; line-height: 1.25; text-align: center; animation-delay: 1.4s">{{namaPendek}}</p>
+<div class="k1-in" style="position: absolute; z-index: 5; left: 206px; top: 382px; animation-delay: 1.5s"><svg width="190" height="16" viewBox="0 0 190 16" aria-hidden="true" style="display:block;margin:0 auto"><path d="M4 8 H78" stroke="#C99A3B" stroke-width="1.3" stroke-linecap="round"></path><path d="M112 8 H186" stroke="#C99A3B" stroke-width="1.3" stroke-linecap="round"></path><path d="M95 1 L101 8 L95 15 L89 8Z" fill="#C99A3B"></path><path d="M82 8 l6 0 M102 8 l6 0" stroke="#C99A3B" stroke-width="1.3"></path></svg></div>
+<p class="k1-in" style="position: absolute; z-index: 5; left: 196px; right: 12px; top: 408px; margin: 0; text-align: center; font-size: 12.5px; line-height: 1.55; color: #2F3B2C; animation-delay: 1.5s">Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir untuk memberikan doa restu kepada putra kami.</p>
+<p class="k1-in" style="position: absolute; z-index: 5; left: 200px; right: 14px; top: 548px; margin: 0; text-align: center; font-size: 12.5px; line-height: 1.5; color: #4D5A47; animation-delay: 1.6s">Atas kehadiran dan doa restunya, kami ucapkan terima kasih.</p>
+<div class="card k1-in" style="position: absolute; z-index: 6; left: 16px; right: 16px; top: 644px; padding: 14px 6px; display: grid; grid-template-columns: 1fr 1fr 1fr; align-items: start; text-align: center; border-radius: 26px; animation-delay: 1.7s">
+<div style="padding: 0 6px; display: flex; flex-direction: column; align-items: center; gap: 2px"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#3A6B35" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16v14H4zM4 10h16M8 3v4M16 3v4"></path></svg><span style="font-size: 11.5px; color: #4D5A47">Hari / Tanggal</span><b style="font-size: 12.5px; line-height: 1.3; color: #2F3B2C">Minggu,<br>14 Feb 2027</b></div>
+<div style="padding: 0 6px; display: flex; flex-direction: column; align-items: center; gap: 2px; border-left: 1px solid #D9BE72; border-right: 1px solid #D9BE72"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#3A6B35" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21a9 9 0 100-18 9 9 0 000 18zM12 7v5l3 2"></path></svg><span style="font-size: 11.5px; color: #4D5A47">Waktu</span><b style="font-size: 13px; line-height: 1.3; color: #2F3B2C">09.00 WIB<br><span style="font-weight: 600; font-size: 12px">s/d selesai</span></b></div>
+<div style="padding: 0 6px; display: flex; flex-direction: column; align-items: center; gap: 2px"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#3A6B35" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.5-7-11a7 7 0 0114 0c0 4.5-7 11-7 11zM12 12.5a2.5 2.5 0 100-5 2.5 2.5 0 000 5z"></path></svg><span style="font-size: 11.5px; color: #4D5A47">Tempat</span><b style="font-size: 13px; line-height: 1.3; color: #2F3B2C">Rumah Kami<br><span style="font-weight: 600; font-size: 11.5px">Jl. Cigadung Raya No. 21, Bandung</span></b></div>
+</div>
+<div style="position: absolute; left: 0; bottom: 0; z-index: 1"><div style="position:relative;width:390px;height:170px"><div style="position:absolute;left:0;top:0"><svg width="390" height="170" viewBox="0 0 390 170" aria-hidden="true" style="display:block;overflow:visible;"><path d="M0 70 C70 40 150 66 230 62 C300 58 350 36 390 48 V170 H0Z" fill="#D5E3BE"></path><path d="M0 96 C80 70 160 94 240 90 C310 86 350 70 390 78 V170 H0Z" fill="#A9C98B"></path><path d="M0 120 C90 98 170 124 250 118 C320 112 360 98 390 104" fill="none" stroke="#C99A3B" stroke-width="2.2"></path><path d="M0 124 C90 102 170 128 250 122 C320 116 360 102 390 108 V170 H0Z" fill="#4E7F3F"></path><path d="M0 146 C100 126 180 150 260 144 C330 138 370 126 390 130 V170 H0Z" fill="#2F5F2E"></path></svg></div><div style="position:absolute;left:8px;top:48px" class="k1-in"><div style="transform:scale(.62);transform-origin:0 0"><svg width="200" height="250" viewBox="0 0 200 250" aria-hidden="true" style="display:block;overflow:visible">
+<rect x="0" y="130" width="22" height="120" fill="#F3EBD0"></rect><path d="M-3 130 C-3 108 25 108 25 130Z" fill="#E4C77A"></path><path d="M11 112 V100" stroke="#C99A3B" stroke-width="1.6"></path>
+<rect x="30" y="120" width="170" height="130" fill="#F3EBD0" stroke="#E3D6A8" stroke-width="1"></rect>
+<path d="M44 124 C44 40 186 40 186 124Z" fill="#E4C77A" stroke="#D2B466" stroke-width="1.2"></path>
+<path d="M115 52 V22" stroke="#C99A3B" stroke-width="2"></path><path d="M123 14 A10 10 0 1 1 114 4 A8 8 0 1 0 123 14Z" fill="#C99A3B"></path>
+<rect x="40" y="124" width="150" height="8" fill="#E8DCB0"></rect>
+<path d="M52 170 V152 a7 7 0 0 1 14 0 V170Z" fill="#D9C78E"></path><path d="M78 170 V152 a7 7 0 0 1 14 0 V170Z" fill="#D9C78E"></path><path d="M104 170 V152 a7 7 0 0 1 14 0 V170Z" fill="#D9C78E"></path><path d="M130 170 V152 a7 7 0 0 1 14 0 V170Z" fill="#D9C78E"></path><path d="M156 170 V152 a7 7 0 0 1 14 0 V170Z" fill="#D9C78E"></path>
+<path d="M60 232 V206 a8 8 0 0 1 16 0 V232Z" fill="#D9C78E"></path><path d="M100 232 V206 a8 8 0 0 1 16 0 V232Z" fill="#D9C78E"></path><path d="M140 232 V206 a8 8 0 0 1 16 0 V232Z" fill="#D9C78E"></path>
+</svg></div></div><div style="position:absolute;left:0;top:0"><svg width="390" height="170" viewBox="0 0 390 170" aria-hidden="true" style="display:block;overflow:visible;"><circle cx="-12.6" cy="155.2" r="6.3" fill="#6E9B52" opacity="0.8"></circle><circle cx="-13.6" cy="141.5" r="7.5" fill="#4F8040" opacity="0.9"></circle><circle cx="-1.2" cy="152.3" r="10.9" fill="#8DB66F" opacity="0.8"></circle><circle cx="-5.7" cy="154.5" r="9.4" fill="#8DB66F" opacity="0.7"></circle><circle cx="-13.8" cy="140.9" r="6.1" fill="#4F8040" opacity="0.6"></circle><circle cx="7.3" cy="139.2" r="6.6" fill="#4F8040" opacity="0.7"></circle><circle cx="-22.9" cy="153.8" r="5.5" fill="#8DB66F" opacity="0.9"></circle><circle cx="-18" cy="133.5" r="5.7" fill="#6E9B52" opacity="0.7"></circle><circle cx="7.5" cy="153.9" r="7.8" fill="#8DB66F" opacity="0.7"></circle><circle cx="3.1" cy="162.8" r="7.7" fill="#4F8040" opacity="0.8"></circle><circle cx="-4" cy="148.4" r="5.9" fill="#8DB66F" opacity="0.8"></circle><circle cx="-9.6" cy="143.4" r="9.5" fill="#4F8040" opacity="0.6"></circle><circle cx="4.6" cy="152.8" r="6.4" fill="#8DB66F" opacity="0.9"></circle><circle cx="-11.5" cy="138.3" r="10.1" fill="#8DB66F" opacity="0.9"></circle><circle cx="-14.8" cy="134.5" r="7.7" fill="#4F8040" opacity="0.9"></circle><circle cx="-16.8" cy="146.6" r="10.1" fill="#8DB66F" opacity="0.7"></circle><circle cx="-16.2" cy="159.1" r="9.4" fill="#6E9B52" opacity="0.6"></circle><circle cx="-15.2" cy="142.4" r="10.5" fill="#8DB66F" opacity="0.7"></circle><circle cx="-0.9" cy="148" r="10.5" fill="#6E9B52" opacity="0.9"></circle><circle cx="-11.3" cy="160.6" r="5.9" fill="#4F8040" opacity="0.7"></circle><circle cx="-3.2" cy="152.7" r="9.1" fill="#8DB66F" opacity="0.9"></circle><circle cx="-24.2" cy="148.3" r="8.1" fill="#8DB66F" opacity="0.7"></circle><circle cx="349.3" cy="135.4" r="10.6" fill="#8DB66F" opacity="0.6"></circle><circle cx="374.6" cy="149.9" r="12.9" fill="#4F8040" opacity="0.7"></circle><circle cx="358.9" cy="137.3" r="12.5" fill="#8DB66F" opacity="0.8"></circle><circle cx="343.8" cy="114.6" r="11.8" fill="#6E9B52" opacity="0.8"></circle><circle cx="350.1" cy="135.8" r="15" fill="#4F8040" opacity="0.7"></circle><circle cx="348.4" cy="142.6" r="14.7" fill="#8DB66F" opacity="0.6"></circle><circle cx="379" cy="151.1" r="13.3" fill="#8DB66F" opacity="0.9"></circle><circle cx="310.5" cy="129.2" r="11.5" fill="#4F8040" opacity="0.7"></circle><circle cx="324.5" cy="116.1" r="11.3" fill="#8DB66F" opacity="0.8"></circle><circle cx="359.1" cy="138" r="10.7" fill="#8DB66F" opacity="0.9"></circle><circle cx="360.5" cy="127.2" r="12.1" fill="#6E9B52" opacity="0.7"></circle><circle cx="332.9" cy="152.5" r="14.2" fill="#4F8040" opacity="0.8"></circle><circle cx="344.5" cy="132.6" r="14.4" fill="#8DB66F" opacity="0.8"></circle><circle cx="345.2" cy="164.6" r="14" fill="#8DB66F" opacity="0.8"></circle><circle cx="367.7" cy="115.8" r="10.2" fill="#8DB66F" opacity="0.9"></circle><circle cx="347.8" cy="137.2" r="15.9" fill="#4F8040" opacity="0.9"></circle><circle cx="339.2" cy="154.8" r="11.6" fill="#4F8040" opacity="0.8"></circle><circle cx="349.1" cy="143.7" r="13" fill="#6E9B52" opacity="0.9"></circle><circle cx="328.2" cy="143.9" r="11.3" fill="#8DB66F" opacity="0.8"></circle><circle cx="351.6" cy="136.8" r="9.2" fill="#4F8040" opacity="0.7"></circle><circle cx="339.5" cy="119.2" r="11.5" fill="#4F8040" opacity="0.9"></circle><circle cx="310.3" cy="130.5" r="15.5" fill="#8DB66F" opacity="0.8"></circle><circle cx="221.2" cy="161" r="5.5" fill="#4F8040" opacity="0.7"></circle><circle cx="204.3" cy="156.4" r="7.7" fill="#8DB66F" opacity="0.6"></circle><circle cx="196.9" cy="160.8" r="8.9" fill="#8DB66F" opacity="0.9"></circle><circle cx="214" cy="155.8" r="5.1" fill="#6E9B52" opacity="0.9"></circle><circle cx="203.4" cy="159.2" r="7.3" fill="#4F8040" opacity="0.6"></circle><circle cx="187.2" cy="169.5" r="6.1" fill="#6E9B52" opacity="0.7"></circle><circle cx="206.4" cy="158.3" r="9.3" fill="#6E9B52" opacity="0.7"></circle><circle cx="214.6" cy="151.9" r="5.3" fill="#8DB66F" opacity="0.8"></circle><circle cx="204.1" cy="157.1" r="8.9" fill="#4F8040" opacity="0.9"></circle><circle cx="211.4" cy="154.4" r="7.3" fill="#8DB66F" opacity="0.8"></circle><circle cx="206.3" cy="159" r="6.3" fill="#8DB66F" opacity="0.7"></circle><circle cx="202.8" cy="146" r="5.1" fill="#8DB66F" opacity="0.8"></circle><circle cx="198.7" cy="173.5" r="8.3" fill="#4F8040" opacity="0.9"></circle><circle cx="227.4" cy="162.5" r="7.7" fill="#6E9B52" opacity="0.7"></circle><circle cx="192.1" cy="145.6" r="8.3" fill="#8DB66F" opacity="0.9"></circle><circle cx="215" cy="164.1" r="6.9" fill="#6E9B52" opacity="0.7"></circle><circle cx="220" cy="166.8" r="8.8" fill="#6E9B52" opacity="0.9"></circle><circle cx="226.6" cy="156.8" r="9" fill="#4F8040" opacity="0.6"></circle><circle cx="198.9" cy="157.1" r="8.4" fill="#4F8040" opacity="0.9"></circle><circle cx="210.8" cy="152.6" r="8.2" fill="#6E9B52" opacity="0.9"></circle><circle cx="214.2" cy="148.1" r="5.7" fill="#8DB66F" opacity="0.7"></circle><circle cx="196.9" cy="153.9" r="8.6" fill="#4F8040" opacity="0.7"></circle><path d="M396 166 Q340 130 290 100" fill="none" stroke="#8FA46F" stroke-width="1.6" stroke-linecap="round"></path><use href="#k1-leaf" fill="#4F8040" opacity="0.8" transform="translate(380.1 155.8) rotate(-103.6) scale(1.3)"></use><use href="#k1-leaf" fill="#4F8040" opacity="0.9" transform="translate(364.5 145.9) rotate(-103.1) scale(1)"></use><use href="#k1-leaf" fill="#8DB66F" opacity="1" transform="translate(349.1 136.2) rotate(-108.7) scale(0.9)"></use><use href="#k1-leaf" fill="#6E9B52" opacity="0.8" transform="translate(334 126.8) rotate(-189.5) scale(0.8)"></use><use href="#k1-leaf" fill="#4F8040" opacity="0.8" transform="translate(334 126.8) rotate(-93.3) scale(0.9)"></use><use href="#k1-leaf" fill="#4F8040" opacity="0.8" transform="translate(319.1 117.6) rotate(-108.2) scale(0.8)"></use><use href="#k1-leaf" fill="#6E9B52" opacity="0.9" transform="translate(304.4 108.7) rotate(-204) scale(0.7)"></use><use href="#k1-leaf" fill="#8DB66F" opacity="0.9" transform="translate(304.4 108.7) rotate(-106.8) scale(0.7)"></use><use href="#k1-leaf" fill="#8DB66F" transform="translate(290 100) rotate(-149) scale(0.8)"></use></svg></div></div></div>
+<div style="position: absolute; left: 24px; right: 24px; z-index: 7; top: 786px; display: flex; flex-direction: column; align-items: center; gap: 10px">
+<div class="card k1-in" style="width: 100%; padding: 12px 16px; display: flex; flex-direction: column; gap: 1px; animation-delay: 1.8s">
+<p style="margin: 0; font-size: 12.5px; color: #4D5A47">Kepada Yth. Bapak/Ibu/Saudara/i</p>
+<p style="margin: 0; font-size: 17px; font-weight: 800; color: #2F3B2C">Ibu Siti Rahmawati &amp; Keluarga</p>
+</div>
+<div class="k1-in" style="animation-delay: 2s"><button class="btn k1-pulse" onClick="{{toggleOpen}}" style="min-width: 210px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18v12H3zM3 7l9 6 9-6"></path></svg> {{openLabel}}</button></div>
+</div>
+</section>
+
+<!-- 2. DOA -->
+<section id="k1-doa" class="sec" style="background: #E9EFDC; padding-top: 84px; padding-bottom: 76px">
+<svg width="390" height="28" viewBox="0 0 390 28" aria-hidden="true" style="display:block;position:absolute;left:0;top:-27px"><path d="M0 28 V14 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 V28Z" fill="#E9EFDC"></path></svg>
+<div style="position: absolute; left: 0; top: 0; opacity: .9"><svg width="200" height="80" viewBox="0 0 200 80" aria-hidden="true" style="display:block;overflow:visible;"><g ><path d="M-6 0 Q40 6 96 34" fill="none" stroke="#8FA46F" stroke-width="1.6" stroke-linecap="round"></path><use href="#k1-leaf" fill="#4F8040" opacity="1" transform="translate(7.3 2.2) rotate(-43) scale(1.1)"></use><use href="#k1-leaf" fill="#8DB66F" opacity="0.9" transform="translate(7.3 2.2) rotate(59.3) scale(1.2)"></use><use href="#k1-leaf" fill="#4F8040" opacity="0.8" transform="translate(21.1 5.2) rotate(-22) scale(0.9)"></use><use href="#k1-leaf" fill="#6E9B52" opacity="0.9" transform="translate(21.1 5.2) rotate(56.2) scale(0.9)"></use><use href="#k1-leaf" fill="#4F8040" opacity="0.8" transform="translate(35.3 9.2) rotate(-39) scale(0.8)"></use><use href="#k1-leaf" fill="#B2CF95" opacity="0.8" transform="translate(35.3 9.2) rotate(66) scale(0.8)"></use><use href="#k1-leaf" fill="#6E9B52" opacity="0.9" transform="translate(49.8 14) rotate(-18.5) scale(0.8)"></use><use href="#k1-leaf" fill="#8DB66F" opacity="0.9" transform="translate(49.8 14) rotate(64.7) scale(0.8)"></use><use href="#k1-leaf" fill="#8DB66F" opacity="0.9" transform="translate(64.8 19.8) rotate(-35.1) scale(0.6)"></use><use href="#k1-leaf" fill="#6E9B52" opacity="0.8" transform="translate(64.8 19.8) rotate(81.5) scale(0.7)"></use><use href="#k1-leaf" fill="#8DB66F" opacity="1" transform="translate(80.2 26.4) rotate(-33) scale(0.5)"></use><use href="#k1-leaf" fill="#4F8040" opacity="0.9" transform="translate(80.2 26.4) rotate(70) scale(0.6)"></use><use href="#k1-leaf" fill="#8DB66F" transform="translate(96 34) rotate(26.6) scale(0.7)"></use></g></svg></div>
+<div style="position: absolute; right: 0; top: 0; opacity: .9; width: 200px"><svg width="200" height="80" viewBox="0 0 200 80" aria-hidden="true" style="display:block;overflow:visible;"><g transform="translate(200 0) scale(-1 1)"><path d="M-6 0 Q40 6 96 34" fill="none" stroke="#8FA46F" stroke-width="1.6" stroke-linecap="round"></path><use href="#k1-leaf" fill="#4F8040" opacity="1" transform="translate(7.3 2.2) rotate(-43) scale(1.1)"></use><use href="#k1-leaf" fill="#8DB66F" opacity="0.9" transform="translate(7.3 2.2) rotate(59.3) scale(1.2)"></use><use href="#k1-leaf" fill="#4F8040" opacity="0.8" transform="translate(21.1 5.2) rotate(-22) scale(0.9)"></use><use href="#k1-leaf" fill="#6E9B52" opacity="0.9" transform="translate(21.1 5.2) rotate(56.2) scale(0.9)"></use><use href="#k1-leaf" fill="#4F8040" opacity="0.8" transform="translate(35.3 9.2) rotate(-39) scale(0.8)"></use><use href="#k1-leaf" fill="#B2CF95" opacity="0.8" transform="translate(35.3 9.2) rotate(66) scale(0.8)"></use><use href="#k1-leaf" fill="#6E9B52" opacity="0.9" transform="translate(49.8 14) rotate(-18.5) scale(0.8)"></use><use href="#k1-leaf" fill="#8DB66F" opacity="0.9" transform="translate(49.8 14) rotate(64.7) scale(0.8)"></use><use href="#k1-leaf" fill="#8DB66F" opacity="0.9" transform="translate(64.8 19.8) rotate(-35.1) scale(0.6)"></use><use href="#k1-leaf" fill="#6E9B52" opacity="0.8" transform="translate(64.8 19.8) rotate(81.5) scale(0.7)"></use><use href="#k1-leaf" fill="#8DB66F" opacity="1" transform="translate(80.2 26.4) rotate(-33) scale(0.5)"></use><use href="#k1-leaf" fill="#4F8040" opacity="0.9" transform="translate(80.2 26.4) rotate(70) scale(0.6)"></use><use href="#k1-leaf" fill="#8DB66F" transform="translate(96 34) rotate(26.6) scale(0.7)"></use></g></svg></div>
+<div style="position: relative; display: flex; flex-direction: column; gap: 18px; align-items: center; padding-top: 24px">
+<svg width="190" height="16" viewBox="0 0 190 16" aria-hidden="true" style="display:block;margin:0 auto"><path d="M4 8 H78" stroke="#3A6B35" stroke-width="1.3" stroke-linecap="round"></path><path d="M112 8 H186" stroke="#3A6B35" stroke-width="1.3" stroke-linecap="round"></path><path d="M95 1 L101 8 L95 15 L89 8Z" fill="#C99A3B"></path><path d="M82 8 l6 0 M102 8 l6 0" stroke="#3A6B35" stroke-width="1.3"></path></svg>
+<p class="ar rv" dir="rtl" lang="ar" style="font-size: 25px; line-height: 2">رَبِّ اجْعَلْنِي مُقِيمَ الصَّلَاةِ وَمِنْ ذُرِّيَّتِي رَبَّنَا وَتَقَبَّلْ دُعَاءِ</p>
+<p class="txt" style="color: #2F3B2C">“Ya Tuhanku, jadikanlah aku dan anak cucuku orang-orang yang tetap melaksanakan salat. Ya Tuhan kami, perkenankanlah doaku.”</p>
+<p style="margin: 0; font-size: 14px; font-weight: 800; letter-spacing: 0.08em; color: #3A6B35">QS. Ibrahim: 40</p>
+<svg width="190" height="16" viewBox="0 0 190 16" aria-hidden="true" style="display:block;margin:0 auto"><path d="M4 8 H78" stroke="#3A6B35" stroke-width="1.3" stroke-linecap="round"></path><path d="M112 8 H186" stroke="#3A6B35" stroke-width="1.3" stroke-linecap="round"></path><path d="M95 1 L101 8 L95 15 L89 8Z" fill="#C99A3B"></path><path d="M82 8 l6 0 M102 8 l6 0" stroke="#3A6B35" stroke-width="1.3"></path></svg>
+</div>
+</section>
+
+<!-- 3. ANANDA -->
+<section id="k1-anak" class="sec" style="background: #FBF6E8; padding-top: 80px; padding-bottom: 64px">
+<svg width="390" height="28" viewBox="0 0 390 28" aria-hidden="true" style="display:block;position:absolute;left:0;top:-27px"><path d="M0 28 V14 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 V28Z" fill="#FBF6E8"></path></svg>
+<div style="position: relative; display: flex; flex-direction: column; gap: 12px; align-items: center">
+<p style="margin: 0; font-size: 13px; font-weight: 800; color: #2F3B2C">Assalamu’alaikum Warahmatullahi Wabarakatuh</p>
+<p class="txt">Dengan memohon rahmat dan ridha Allah SWT, kami bermaksud menyelenggarakan syukuran khitan putra kami:</p>
+<div class="rv" style="width: 270px; height: 320px; margin: 6px 0 0"><img class="k1-bimg" src="{{fotoAnak}}" alt="{{fotoAlt}}" width="270" height="320" style="width: 270px; height: 320px"></div>
+<p class="disp rv" style="font-size: 25px; margin-top: -8px">Muhammad Haidar Al-Fatih</p>
+<p class="txt" style="font-style: italic; max-width: 300px">“Haidar” berarti singa yang gagah dan “Al-Fatih” sang pembuka, semoga kelak menjadi anak yang saleh, berani, dan berilmu.</p>
+<div class="stat rv" style="margin-top: 6px">
+<div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#3A6B35" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21h16v-7H4zM4 17c3 2 5-2 8 0s5 2 8 0M12 14V9M12 6.5v.01"></path></svg><b>8 tahun</b><span>Usia</span></div>
+<div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#3A6B35" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7c-2-2-5-2-8-1v13c3-1 6-1 8 1 2-2 5-2 8-1V6c-3-1-6-1-8 1zM12 7v13"></path></svg><b>Kelas 3 SD</b><span>Pendidikan</span></div>
+<div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#3A6B35" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11a3 3 0 100-6 3 3 0 000 6zM3 20c0-3 3-5 6-5s6 2 6 5M17 11a2.5 2.5 0 100-5M17 15c2.5 0 4.5 1.7 4.5 4"></path></svg><b>Ke-2</b><span>Dari 3 saudara</span></div>
+</div>
+<p class="txt" style="margin-top: 8px"><b style="color: #2F3B2C">Putra dari</b><br>Bapak Ahmad Fauzi<br>&amp; Ibu Siti Nurhaliza</p>
+</div>
+</section>
+
+<!-- 4. HITUNG MUNDUR -->
+<section id="k1-acara" class="sec" style="background: #E9EFDC; padding-top: 80px; padding-bottom: 64px">
+<svg width="390" height="28" viewBox="0 0 390 28" aria-hidden="true" style="display:block;position:absolute;left:0;top:-27px"><path d="M0 28 V14 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 V28Z" fill="#E9EFDC"></path></svg>
+<div style="position: relative; display: flex; flex-direction: column; gap: 18px; align-items: center">
+<p class="kick">Menuju hari syukuran</p>
+<p class="disp" style="font-size: 34px; margin-top: -4px">Insya Allah</p>
+<div class="cd rv" style="width: 100%">
+<div><b>{{cd.d}}</b><span>Hari</span></div>
+<div><b>{{cd.h}}</b><span>Jam</span></div>
+<div><b>{{cd.m}}</b><span>Menit</span></div>
+<div><b>{{cd.s}}</b><span>Detik</span></div>
+</div>
+<p style="margin: 0; font-size: 17px; font-weight: 800; color: #2B5A2B">Minggu, 14 Februari 2027</p>
+<button class="btn btn-o"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16v14H4zM4 10h16M8 3v4M16 3v4"></path></svg> Simpan ke Kalender</button>
+</div>
+</section>
+
+<!-- 5. ACARA -->
+<section id="k1-lokasi" class="sec" style="background: #FBF6E8; padding-top: 80px; padding-bottom: 72px">
+<svg width="390" height="28" viewBox="0 0 390 28" aria-hidden="true" style="display:block;position:absolute;left:0;top:-27px"><path d="M0 28 V14 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 V28Z" fill="#FBF6E8"></path></svg>
+<div style="position: relative; display: flex; flex-direction: column; gap: 22px; align-items: center">
+<p class="kick">Rangkaian acara</p>
+<p class="disp" style="font-size: 32px; margin-top: -6px">Waktu &amp; Tempat</p>
+<sc-for list="{{events}}" as="ev" hint-placeholder-count="2">
+<div class="card rv" style="width: 100%; padding: 26px 20px 24px; display: flex; flex-direction: column; align-items: center; gap: 10px">
+<p class="disp" style="font-size: 24px">{{ev.name}}</p>
+<svg width="190" height="16" viewBox="0 0 190 16" aria-hidden="true" style="display:block;margin:0 auto"><path d="M4 8 H78" stroke="#C99A3B" stroke-width="1.3" stroke-linecap="round"></path><path d="M112 8 H186" stroke="#C99A3B" stroke-width="1.3" stroke-linecap="round"></path><path d="M95 1 L101 8 L95 15 L89 8Z" fill="#C99A3B"></path><path d="M82 8 l6 0 M102 8 l6 0" stroke="#C99A3B" stroke-width="1.3"></path></svg>
+<div class="row"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16v14H4zM4 10h16M8 3v4M16 3v4"></path></svg><span>{{ev.date}}</span></div>
+<div class="row"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21a9 9 0 100-18 9 9 0 000 18zM12 7v5l3 2"></path></svg><span>{{ev.time}}</span></div>
+<div class="row" style="margin-top: 4px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.5-7-11a7 7 0 0114 0c0 4.5-7 11-7 11zM12 12.5a2.5 2.5 0 100-5 2.5 2.5 0 000 5z"></path></svg><span><b style="color: #2F3B2C">{{ev.place}}</b><br>{{ev.addr}}</span></div>
+<button class="btn btn-o" style="margin-top: 8px">Lihat Lokasi</button>
+</div>
+</sc-for>
+</div>
+</section>
+
+<!-- 6. GALERI -->
+<section id="k1-galeri" class="sec" style="background: #E9EFDC; padding-top: 80px; padding-bottom: 72px">
+<svg width="390" height="28" viewBox="0 0 390 28" aria-hidden="true" style="display:block;position:absolute;left:0;top:-27px"><path d="M0 28 V14 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 V28Z" fill="#E9EFDC"></path></svg>
+<div style="position: relative; display: flex; flex-direction: column; gap: 18px; align-items: center">
+<p class="kick">Galeri</p>
+<p class="disp" style="font-size: 32px; margin-top: -6px">Ananda</p>
+<p class="txt">Momen-momen Haidar yang kami syukuri.</p>
+<div class="gal rv" style="width: 100%">
+<div style="display: flex; flex-direction: column; gap: 10px"><div class="ph" style="height: 230px; border-radius: 90px 90px 22px 22px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4zM12 16a3 3 0 100-6 3 3 0 000 6z"></path></svg></div><div class="ph" style="height: 150px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4zM12 16a3 3 0 100-6 3 3 0 000 6z"></path></svg></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px"><div class="ph" style="height: 150px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4zM12 16a3 3 0 100-6 3 3 0 000 6z"></path></svg></div><div class="ph" style="height: 230px; border-radius: 90px 90px 22px 22px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4zM12 16a3 3 0 100-6 3 3 0 000 6z"></path></svg></div></div>
+</div>
+</div>
+</section>
+
+<!-- 7. RSVP -->
+<section class="sec" style="background: #FBF6E8; padding-top: 80px; padding-bottom: 56px">
+<svg width="390" height="28" viewBox="0 0 390 28" aria-hidden="true" style="display:block;position:absolute;left:0;top:-27px"><path d="M0 28 V14 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 V28Z" fill="#FBF6E8"></path></svg>
+<div style="position: relative; display: flex; flex-direction: column; gap: 16px; align-items: center">
+<p class="kick">Konfirmasi kehadiran</p>
+<p class="disp" style="font-size: 32px; margin-top: -6px">RSVP</p>
+<p class="txt"><b style="color: #2F3B2C">{{rsvpCount}} tamu</b> sudah konfirmasi. Mohon kabari kami juga, ya.</p>
+<div class="card rv" style="width: 100%; padding: 20px; display: flex; flex-direction: column; gap: 16px">
+<div><p class="lbl">Nama</p><div class="field">Ibu Siti Rahmawati &amp; Keluarga</div></div>
+<div><p class="lbl">Apakah Anda akan hadir?</p>
+<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px">
+<button onClick="{{pickHadir}}" style="{{hadirStyle}}">Insya Allah hadir</button>
+<button onClick="{{pickTidak}}" style="{{tidakStyle}}">Belum bisa hadir</button>
+</div></div>
+<div style="{{jumlahWrap}}"><p class="lbl">Jumlah yang hadir</p>
+<div style="display: flex; align-items: center; justify-content: space-between; border: 1.5px solid #E1DCC0; border-radius: 16px; padding: 6px; background: #FFFFFF">
+<button onClick="{{minus}}" aria-label="Kurangi" style="width: 44px; height: 44px; border-radius: 12px; border: 0; background: #E9EFDC; color: #2B5A2B; font-size: 22px; font-weight: 700; cursor: pointer">−</button>
+<span style="font-size: 17px; font-weight: 800">{{jumlah}} orang</span>
+<button onClick="{{plus}}" aria-label="Tambah" style="width: 44px; height: 44px; border-radius: 12px; border: 0; background: #E9EFDC; color: #2B5A2B; font-size: 22px; font-weight: 700; cursor: pointer">+</button>
+</div></div>
+<button class="btn" style="width: 100%">Kirim Konfirmasi</button>
+</div>
+</div>
+</section>
+
+<!-- 8. KADO -->
+<section id="k1-kado" class="sec" style="background: #E9EFDC; padding-top: 80px; padding-bottom: 64px; {{kadoStyle}}">
+<svg width="390" height="28" viewBox="0 0 390 28" aria-hidden="true" style="display:block;position:absolute;left:0;top:-27px"><path d="M0 28 V14 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 V28Z" fill="#E9EFDC"></path></svg>
+<div style="position: relative; display: flex; flex-direction: column; gap: 16px; align-items: center">
+<p class="kick">Tanda kasih</p>
+<p class="disp" style="font-size: 28px; margin-top: -6px">Tanda Kasih</p>
+<p class="txt">Doa Anda adalah hadiah terindah untuk Haidar. Bila ingin memberi tanda kasih, bisa melalui:</p>
+<div class="rv" style="width: 100%; border-radius: 26px; background: linear-gradient(135deg, #4F8040, #3A6B35); padding: 20px; text-align: left; position: relative; overflow: hidden; box-shadow: 0 12px 26px rgba(79,107,49,0.28)">
+<div style="position: relative; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; align-items: center; justify-content: space-between"><span style="font-size: 15px; font-weight: 800; color: #FFFFFF">Bank Syariah Indonesia</span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F2D48A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10h18v4H3zM5 14h14v7H5zM12 10v11M12 10c-2-4-7-4-6-1 1 2 6 1 6 1zM12 10c2-4 7-4 6-1-1 2-6 1-6 1z"></path></svg></div>
+<span style="font-size: 24px; font-weight: 800; letter-spacing: 0.08em; color: #F2D48A">7234 5678 90</span>
+<span style="font-size: 14px; color: #FFFFFF">a.n. Ahmad Fauzi</span>
+<button onClick="{{copy}}" style="align-self: flex-start; min-height: 44px; padding: 10px 18px; border-radius: 999px; border: 0; background: #F2D48A; color: #2B5A2B; font-family: inherit; font-size: 14px; font-weight: 800; cursor: pointer">{{copyLabel}}</button>
+</div>
+</div>
+<div class="card" style="width: 100%; padding: 16px; text-align: left; display: flex; flex-direction: column; gap: 4px">
+<p style="margin: 0; font-size: 15px; font-weight: 800">Kirim kado fisik</p>
+<p style="margin: 0; font-size: 14px; line-height: 1.6; color: #4D5A47">Jl. Cigadung Raya No. 21, Kota Bandung, Jawa Barat (Penerima: Siti Nurhaliza)</p>
+</div>
+</div>
+</section>
+
+<!-- 9. UCAPAN -->
+<section id="k1-ucapan" class="sec" style="background: #FBF6E8; padding-top: 80px; padding-bottom: 64px">
+<svg width="390" height="28" viewBox="0 0 390 28" aria-hidden="true" style="display:block;position:absolute;left:0;top:-27px"><path d="M0 28 V14 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 V28Z" fill="#FBF6E8"></path></svg>
+<div style="position: relative; display: flex; flex-direction: column; gap: 16px; align-items: center">
+<p class="kick">Doa untuk Haidar</p>
+<p class="disp" style="font-size: 30px; margin-top: -6px">Ucapan &amp; Doa</p>
+<div class="card rv" style="width: 100%; padding: 20px; display: flex; flex-direction: column; gap: 12px; text-align: left">
+<div class="field" style="color: #667060">Nama Anda</div>
+<div class="field" style="min-height: 88px; color: #667060">Tulis doa untuk Haidar…</div>
+<button class="btn" style="width: 100%">Kirim Doa</button>
+</div>
+<div class="card rv" style="width: 100%; padding: 6px 18px; text-align: left">
+<sc-for list="{{wishes}}" as="w" hint-placeholder-count="3">
+<div style="display: flex; gap: 12px; padding: 14px 0; border-bottom: 1px dashed #D9BE72">
+<span style="flex-shrink: 0; width: 40px; height: 40px; border-radius: 999px; background: #E9EFDC; color: #2B5A2B; font-weight: 800; display: flex; align-items: center; justify-content: center">{{w.i}}</span>
+<div style="display: flex; flex-direction: column; gap: 3px"><span style="font-size: 15px; font-weight: 800">{{w.n}} <span style="font-size: 12px; font-weight: 700; color: #4D5A47">· {{w.t}}</span></span><span style="font-size: 15px; line-height: 1.6; color: #4D5A47">{{w.m}}</span></div>
+</div>
+</sc-for>
+</div>
+</div>
+</section>
+
+<!-- 10. PENUTUP -->
+<section style="position: relative; background: #E9EFDC; padding: 84px 0 0; text-align: center">
+<svg width="390" height="28" viewBox="0 0 390 28" aria-hidden="true" style="display:block;position:absolute;left:0;top:-27px"><path d="M0 28 V14 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 V28Z" fill="#E9EFDC"></path></svg>
+<div style="position: absolute; left: 0; top: 0; opacity: .9"><svg width="200" height="80" viewBox="0 0 200 80" aria-hidden="true" style="display:block;overflow:visible;"><g ><path d="M-6 0 Q40 6 96 34" fill="none" stroke="#8FA46F" stroke-width="1.6" stroke-linecap="round"></path><use href="#k1-leaf" fill="#4F8040" opacity="1" transform="translate(7.3 2.2) rotate(-43) scale(1.1)"></use><use href="#k1-leaf" fill="#8DB66F" opacity="0.9" transform="translate(7.3 2.2) rotate(59.3) scale(1.2)"></use><use href="#k1-leaf" fill="#4F8040" opacity="0.8" transform="translate(21.1 5.2) rotate(-22) scale(0.9)"></use><use href="#k1-leaf" fill="#6E9B52" opacity="0.9" transform="translate(21.1 5.2) rotate(56.2) scale(0.9)"></use><use href="#k1-leaf" fill="#4F8040" opacity="0.8" transform="translate(35.3 9.2) rotate(-39) scale(0.8)"></use><use href="#k1-leaf" fill="#B2CF95" opacity="0.8" transform="translate(35.3 9.2) rotate(66) scale(0.8)"></use><use href="#k1-leaf" fill="#6E9B52" opacity="0.9" transform="translate(49.8 14) rotate(-18.5) scale(0.8)"></use><use href="#k1-leaf" fill="#8DB66F" opacity="0.9" transform="translate(49.8 14) rotate(64.7) scale(0.8)"></use><use href="#k1-leaf" fill="#8DB66F" opacity="0.9" transform="translate(64.8 19.8) rotate(-35.1) scale(0.6)"></use><use href="#k1-leaf" fill="#6E9B52" opacity="0.8" transform="translate(64.8 19.8) rotate(81.5) scale(0.7)"></use><use href="#k1-leaf" fill="#8DB66F" opacity="1" transform="translate(80.2 26.4) rotate(-33) scale(0.5)"></use><use href="#k1-leaf" fill="#4F8040" opacity="0.9" transform="translate(80.2 26.4) rotate(70) scale(0.6)"></use><use href="#k1-leaf" fill="#8DB66F" transform="translate(96 34) rotate(26.6) scale(0.7)"></use></g></svg></div>
+<div style="position: absolute; right: 0; top: 0; opacity: .9; width: 200px"><svg width="200" height="80" viewBox="0 0 200 80" aria-hidden="true" style="display:block;overflow:visible;"><g transform="translate(200 0) scale(-1 1)"><path d="M-6 0 Q40 6 96 34" fill="none" stroke="#8FA46F" stroke-width="1.6" stroke-linecap="round"></path><use href="#k1-leaf" fill="#4F8040" opacity="1" transform="translate(7.3 2.2) rotate(-43) scale(1.1)"></use><use href="#k1-leaf" fill="#8DB66F" opacity="0.9" transform="translate(7.3 2.2) rotate(59.3) scale(1.2)"></use><use href="#k1-leaf" fill="#4F8040" opacity="0.8" transform="translate(21.1 5.2) rotate(-22) scale(0.9)"></use><use href="#k1-leaf" fill="#6E9B52" opacity="0.9" transform="translate(21.1 5.2) rotate(56.2) scale(0.9)"></use><use href="#k1-leaf" fill="#4F8040" opacity="0.8" transform="translate(35.3 9.2) rotate(-39) scale(0.8)"></use><use href="#k1-leaf" fill="#B2CF95" opacity="0.8" transform="translate(35.3 9.2) rotate(66) scale(0.8)"></use><use href="#k1-leaf" fill="#6E9B52" opacity="0.9" transform="translate(49.8 14) rotate(-18.5) scale(0.8)"></use><use href="#k1-leaf" fill="#8DB66F" opacity="0.9" transform="translate(49.8 14) rotate(64.7) scale(0.8)"></use><use href="#k1-leaf" fill="#8DB66F" opacity="0.9" transform="translate(64.8 19.8) rotate(-35.1) scale(0.6)"></use><use href="#k1-leaf" fill="#6E9B52" opacity="0.8" transform="translate(64.8 19.8) rotate(81.5) scale(0.7)"></use><use href="#k1-leaf" fill="#8DB66F" opacity="1" transform="translate(80.2 26.4) rotate(-33) scale(0.5)"></use><use href="#k1-leaf" fill="#4F8040" opacity="0.9" transform="translate(80.2 26.4) rotate(70) scale(0.6)"></use><use href="#k1-leaf" fill="#8DB66F" transform="translate(96 34) rotate(26.6) scale(0.7)"></use></g></svg></div>
+<div style="position: relative; display: flex; flex-direction: column; gap: 14px; align-items: center; padding: 20px 28px 0">
+<p class="ar" dir="rtl" lang="ar" style="font-size: 27px">جَزَاكُمُ اللّٰهُ خَيْرًا</p>
+<p class="disp" style="font-size: 27px">Jazakumullahu Khairan</p>
+<p class="txt" style="color: #2F3B2C">Atas kehadiran dan doa restunya, kami ucapkan terima kasih.</p>
+<p style="margin: 4px 0 0; padding: 10px 18px; border-radius: 16px; background: #2B5A2B; border: 1.5px solid #C99A3B; font-family: 'Pacifico', cursive; font-size: 17px; line-height: 1.35; color: #FFFFFF">Wassalamu’alaikum Warahmatullahi Wabarakatuh</p>
+<svg width="190" height="16" viewBox="0 0 190 16" aria-hidden="true" style="display:block;margin:0 auto"><path d="M4 8 H78" stroke="#3A6B35" stroke-width="1.3" stroke-linecap="round"></path><path d="M112 8 H186" stroke="#3A6B35" stroke-width="1.3" stroke-linecap="round"></path><path d="M95 1 L101 8 L95 15 L89 8Z" fill="#C99A3B"></path><path d="M82 8 l6 0 M102 8 l6 0" stroke="#3A6B35" stroke-width="1.3"></path></svg>
+<p style="margin: 0; font-size: 14px; color: #2F3B2C">Kami yang berbahagia,</p>
+<p class="rv" style="margin: 0; padding: 12px 22px; border-radius: 999px; background: #D9E5C6; font-size: 15px; font-weight: 800; color: #2F3B2C">Keluarga Besar<br>Ahmad Fauzi &amp; Siti Nurhaliza</p>
+</div>
+<div style="position: relative; margin-top: 22px; height: 210px"><div style="position:relative;width:390px;height:220px"><div style="position:absolute;left:0;top:0"><svg width="390" height="220" viewBox="0 0 390 220" aria-hidden="true" style="display:block;overflow:visible;"><path d="M0 70 C70 40 150 66 230 62 C300 58 350 36 390 48 V220 H0Z" fill="#D5E3BE"></path><path d="M0 96 C80 70 160 94 240 90 C310 86 350 70 390 78 V220 H0Z" fill="#A9C98B"></path><path d="M0 120 C90 98 170 124 250 118 C320 112 360 98 390 104" fill="none" stroke="#C99A3B" stroke-width="2.2"></path><path d="M0 124 C90 102 170 128 250 122 C320 116 360 102 390 108 V220 H0Z" fill="#4E7F3F"></path><path d="M0 146 C100 126 180 150 260 144 C330 138 370 126 390 130 V220 H0Z" fill="#2F5F2E"></path></svg></div><div style="position:absolute;left:8px;top:98px" class="k1-in"><div style="transform:scale(.62);transform-origin:0 0"><svg width="200" height="250" viewBox="0 0 200 250" aria-hidden="true" style="display:block;overflow:visible">
+<rect x="0" y="130" width="22" height="120" fill="#F3EBD0"></rect><path d="M-3 130 C-3 108 25 108 25 130Z" fill="#E4C77A"></path><path d="M11 112 V100" stroke="#C99A3B" stroke-width="1.6"></path>
+<rect x="30" y="120" width="170" height="130" fill="#F3EBD0" stroke="#E3D6A8" stroke-width="1"></rect>
+<path d="M44 124 C44 40 186 40 186 124Z" fill="#E4C77A" stroke="#D2B466" stroke-width="1.2"></path>
+<path d="M115 52 V22" stroke="#C99A3B" stroke-width="2"></path><path d="M123 14 A10 10 0 1 1 114 4 A8 8 0 1 0 123 14Z" fill="#C99A3B"></path>
+<rect x="40" y="124" width="150" height="8" fill="#E8DCB0"></rect>
+<path d="M52 170 V152 a7 7 0 0 1 14 0 V170Z" fill="#D9C78E"></path><path d="M78 170 V152 a7 7 0 0 1 14 0 V170Z" fill="#D9C78E"></path><path d="M104 170 V152 a7 7 0 0 1 14 0 V170Z" fill="#D9C78E"></path><path d="M130 170 V152 a7 7 0 0 1 14 0 V170Z" fill="#D9C78E"></path><path d="M156 170 V152 a7 7 0 0 1 14 0 V170Z" fill="#D9C78E"></path>
+<path d="M60 232 V206 a8 8 0 0 1 16 0 V232Z" fill="#D9C78E"></path><path d="M100 232 V206 a8 8 0 0 1 16 0 V232Z" fill="#D9C78E"></path><path d="M140 232 V206 a8 8 0 0 1 16 0 V232Z" fill="#D9C78E"></path>
+</svg></div></div><div style="position:absolute;left:0;top:0"><svg width="390" height="220" viewBox="0 0 390 220" aria-hidden="true" style="display:block;overflow:visible;"><circle cx="-12.6" cy="205.2" r="6.3" fill="#6E9B52" opacity="0.8"></circle><circle cx="-13.6" cy="191.5" r="7.5" fill="#4F8040" opacity="0.9"></circle><circle cx="-1.2" cy="202.3" r="10.9" fill="#8DB66F" opacity="0.8"></circle><circle cx="-5.7" cy="204.5" r="9.4" fill="#8DB66F" opacity="0.7"></circle><circle cx="-13.8" cy="190.9" r="6.1" fill="#4F8040" opacity="0.6"></circle><circle cx="7.3" cy="189.2" r="6.6" fill="#4F8040" opacity="0.7"></circle><circle cx="-22.9" cy="203.8" r="5.5" fill="#8DB66F" opacity="0.9"></circle><circle cx="-18" cy="183.5" r="5.7" fill="#6E9B52" opacity="0.7"></circle><circle cx="7.5" cy="203.9" r="7.8" fill="#8DB66F" opacity="0.7"></circle><circle cx="3.1" cy="212.8" r="7.7" fill="#4F8040" opacity="0.8"></circle><circle cx="-4" cy="198.4" r="5.9" fill="#8DB66F" opacity="0.8"></circle><circle cx="-9.6" cy="193.4" r="9.5" fill="#4F8040" opacity="0.6"></circle><circle cx="4.6" cy="202.8" r="6.4" fill="#8DB66F" opacity="0.9"></circle><circle cx="-11.5" cy="188.3" r="10.1" fill="#8DB66F" opacity="0.9"></circle><circle cx="-14.8" cy="184.5" r="7.7" fill="#4F8040" opacity="0.9"></circle><circle cx="-16.8" cy="196.6" r="10.1" fill="#8DB66F" opacity="0.7"></circle><circle cx="-16.2" cy="209.1" r="9.4" fill="#6E9B52" opacity="0.6"></circle><circle cx="-15.2" cy="192.4" r="10.5" fill="#8DB66F" opacity="0.7"></circle><circle cx="-0.9" cy="198" r="10.5" fill="#6E9B52" opacity="0.9"></circle><circle cx="-11.3" cy="210.6" r="5.9" fill="#4F8040" opacity="0.7"></circle><circle cx="-3.2" cy="202.7" r="9.1" fill="#8DB66F" opacity="0.9"></circle><circle cx="-24.2" cy="198.3" r="8.1" fill="#8DB66F" opacity="0.7"></circle><circle cx="349.3" cy="185.4" r="10.6" fill="#8DB66F" opacity="0.6"></circle><circle cx="374.6" cy="199.9" r="12.9" fill="#4F8040" opacity="0.7"></circle><circle cx="358.9" cy="187.3" r="12.5" fill="#8DB66F" opacity="0.8"></circle><circle cx="343.8" cy="164.6" r="11.8" fill="#6E9B52" opacity="0.8"></circle><circle cx="350.1" cy="185.8" r="15" fill="#4F8040" opacity="0.7"></circle><circle cx="348.4" cy="192.6" r="14.7" fill="#8DB66F" opacity="0.6"></circle><circle cx="379" cy="201.1" r="13.3" fill="#8DB66F" opacity="0.9"></circle><circle cx="310.5" cy="179.2" r="11.5" fill="#4F8040" opacity="0.7"></circle><circle cx="324.5" cy="166.1" r="11.3" fill="#8DB66F" opacity="0.8"></circle><circle cx="359.1" cy="188" r="10.7" fill="#8DB66F" opacity="0.9"></circle><circle cx="360.5" cy="177.2" r="12.1" fill="#6E9B52" opacity="0.7"></circle><circle cx="332.9" cy="202.5" r="14.2" fill="#4F8040" opacity="0.8"></circle><circle cx="344.5" cy="182.6" r="14.4" fill="#8DB66F" opacity="0.8"></circle><circle cx="345.2" cy="214.6" r="14" fill="#8DB66F" opacity="0.8"></circle><circle cx="367.7" cy="165.8" r="10.2" fill="#8DB66F" opacity="0.9"></circle><circle cx="347.8" cy="187.2" r="15.9" fill="#4F8040" opacity="0.9"></circle><circle cx="339.2" cy="204.8" r="11.6" fill="#4F8040" opacity="0.8"></circle><circle cx="349.1" cy="193.7" r="13" fill="#6E9B52" opacity="0.9"></circle><circle cx="328.2" cy="193.9" r="11.3" fill="#8DB66F" opacity="0.8"></circle><circle cx="351.6" cy="186.8" r="9.2" fill="#4F8040" opacity="0.7"></circle><circle cx="339.5" cy="169.2" r="11.5" fill="#4F8040" opacity="0.9"></circle><circle cx="310.3" cy="180.5" r="15.5" fill="#8DB66F" opacity="0.8"></circle><circle cx="221.2" cy="211" r="5.5" fill="#4F8040" opacity="0.7"></circle><circle cx="204.3" cy="206.4" r="7.7" fill="#8DB66F" opacity="0.6"></circle><circle cx="196.9" cy="210.8" r="8.9" fill="#8DB66F" opacity="0.9"></circle><circle cx="214" cy="205.8" r="5.1" fill="#6E9B52" opacity="0.9"></circle><circle cx="203.4" cy="209.2" r="7.3" fill="#4F8040" opacity="0.6"></circle><circle cx="187.2" cy="219.5" r="6.1" fill="#6E9B52" opacity="0.7"></circle><circle cx="206.4" cy="208.3" r="9.3" fill="#6E9B52" opacity="0.7"></circle><circle cx="214.6" cy="201.9" r="5.3" fill="#8DB66F" opacity="0.8"></circle><circle cx="204.1" cy="207.1" r="8.9" fill="#4F8040" opacity="0.9"></circle><circle cx="211.4" cy="204.4" r="7.3" fill="#8DB66F" opacity="0.8"></circle><circle cx="206.3" cy="209" r="6.3" fill="#8DB66F" opacity="0.7"></circle><circle cx="202.8" cy="196" r="5.1" fill="#8DB66F" opacity="0.8"></circle><circle cx="198.7" cy="223.5" r="8.3" fill="#4F8040" opacity="0.9"></circle><circle cx="227.4" cy="212.5" r="7.7" fill="#6E9B52" opacity="0.7"></circle><circle cx="192.1" cy="195.6" r="8.3" fill="#8DB66F" opacity="0.9"></circle><circle cx="215" cy="214.1" r="6.9" fill="#6E9B52" opacity="0.7"></circle><circle cx="220" cy="216.8" r="8.8" fill="#6E9B52" opacity="0.9"></circle><circle cx="226.6" cy="206.8" r="9" fill="#4F8040" opacity="0.6"></circle><circle cx="198.9" cy="207.1" r="8.4" fill="#4F8040" opacity="0.9"></circle><circle cx="210.8" cy="202.6" r="8.2" fill="#6E9B52" opacity="0.9"></circle><circle cx="214.2" cy="198.1" r="5.7" fill="#8DB66F" opacity="0.7"></circle><circle cx="196.9" cy="203.9" r="8.6" fill="#4F8040" opacity="0.7"></circle><path d="M396 216 Q340 180 290 150" fill="none" stroke="#8FA46F" stroke-width="1.6" stroke-linecap="round"></path><use href="#k1-leaf" fill="#4F8040" opacity="0.8" transform="translate(380.1 205.8) rotate(-103.6) scale(1.3)"></use><use href="#k1-leaf" fill="#4F8040" opacity="0.9" transform="translate(364.5 195.9) rotate(-103.1) scale(1)"></use><use href="#k1-leaf" fill="#8DB66F" opacity="1" transform="translate(349.1 186.2) rotate(-108.7) scale(0.9)"></use><use href="#k1-leaf" fill="#6E9B52" opacity="0.8" transform="translate(334 176.8) rotate(-189.5) scale(0.8)"></use><use href="#k1-leaf" fill="#4F8040" opacity="0.8" transform="translate(334 176.8) rotate(-93.3) scale(0.9)"></use><use href="#k1-leaf" fill="#4F8040" opacity="0.8" transform="translate(319.1 167.6) rotate(-108.2) scale(0.8)"></use><use href="#k1-leaf" fill="#6E9B52" opacity="0.9" transform="translate(304.4 158.7) rotate(-204) scale(0.7)"></use><use href="#k1-leaf" fill="#8DB66F" opacity="0.9" transform="translate(304.4 158.7) rotate(-106.8) scale(0.7)"></use><use href="#k1-leaf" fill="#8DB66F" transform="translate(290 150) rotate(-149) scale(0.8)"></use></svg></div></div></div>
+<div style="position: relative; background: #2B5A2B; padding: 16px 24px; display: flex; align-items: center; justify-content: center; gap: 8px">
+<svg width="22" height="22" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#3A5A86"></rect><text x="31" y="45" text-anchor="middle" font-family="Nunito" font-weight="800" font-size="36" fill="#FFFFFF">n</text><path d="M47 13 l2.2 5.8 5.8 2.2 -5.8 2.2 -2.2 5.8 -2.2 -5.8 -5.8 -2.2 5.8 -2.2z" fill="#EBD29A"></path></svg>
+<span style="font-size: 13px; color: #D9E5C6">Dibuat dengan <b style="color: #FFFFFF">Navija Undangan</b></span>
+</div>
+</section>
+<div class="{{bnavCls}}">
+<button class="{{musicCls}}" onClick="{{toggleMusic}}" aria-label="{{musicLabel}}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V6l11-2v12M9 18a3 3 0 11-6 0 3 3 0 016 0zM20 16a3 3 0 11-6 0 3 3 0 016 0z"></path></svg></button>
+<nav class="k1-bnav" aria-label="Menu undangan"><button class="{{tab_anak}}" onClick="{{go_anak}}"><span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 019.5 4a8 8 0 1010.5 10.5z"></path></svg></span>Ananda</button><button class="{{tab_acara}}" onClick="{{go_acara}}"><span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16v14H4zM4 10h16M8 3v4M16 3v4"></path></svg></span>Acara</button><button class="{{tab_lokasi}}" onClick="{{go_lokasi}}"><span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.5-7-11a7 7 0 0114 0c0 4.5-7 11-7 11zM12 12.5a2.5 2.5 0 100-5 2.5 2.5 0 000 5z"></path></svg></span>Lokasi</button><button class="{{tab_galeri}}" onClick="{{go_galeri}}"><span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h18v14H3zM3 16l5-5 4 4 3-3 6 6"></path></svg></span>Galeri</button><button class="{{tab_ucapan}}" onClick="{{go_ucapan}}"><span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H8l-4 4z"></path></svg></span>Doa</button></nav>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":7000}}'>
+class Component extends DCLogic {
+  constructor(props) { super(props); this.state = { hadir: 'ya', jumlah: 2, copied: false, music: false, opened: false, tab: 'anak', now: Date.now() }; }
+  componentDidMount() {
+    this.timer = setInterval(() => this.setState({ now: Date.now() }), 1000);
+    try {
+      this.io = new IntersectionObserver((entries) => {
+        entries.forEach((e) => { if (e.isIntersecting && this.state.opened) this.setState({ tab: e.target.id.replace('k1-', '') }); });
+      }, { rootMargin: '-45% 0px -50% 0px' });
+      ['anak', 'acara', 'lokasi', 'galeri', 'ucapan'].forEach((k) => { const el = document.getElementById('k1-' + k); if (el) this.io.observe(el); });
+    } catch (e) {}
+  }
+  componentWillUnmount() { clearInterval(this.timer); clearTimeout(this.goTimer); if (this.io) this.io.disconnect(); }
+  go(k) { this.setState({ tab: k }); try { const el = document.getElementById('k1-' + k); if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e) {} }
+  renderVals() {
+    const target = Date.UTC(2027, 1, 14, 2, 0, 0);
+    let diff = Math.max(0, Math.floor((target - this.state.now) / 1000));
+    const d = Math.floor(diff / 86400); diff -= d * 86400;
+    const h = Math.floor(diff / 3600); diff -= h * 3600;
+    const m = Math.floor(diff / 60); const s = diff - m * 60;
+    const pad = (n) => String(n).padStart(2, '0');
+    const pill = 'min-height: 48px; border-radius: 16px; font-family: inherit; font-size: 14px; font-weight: 800; cursor: pointer; ';
+    const on = pill + 'background: #3A6B35; color: #FFFFFF; border: 1.5px solid #3A6B35;';
+    const off = pill + 'background: #FFFFFF; color: #2F3B2C; border: 1.5px solid #E1DCC0;';
+    // Foto anak dari klien. Kosong = pakai kartun anak bawaan tema.
+    const foto = { anak: '' };
+    // Fitur opsional yang dipilih klien saat mengisi data. false = bagian disembunyikan.
+    const fitur = { kado: true };
+    const lokasi = { place: 'Kediaman Keluarga Bapak Ahmad Fauzi', addr: 'Jl. Cigadung Raya No. 21, Kota Bandung' };
+    return {
+      cd: { d: d, h: pad(h), m: pad(m), s: pad(s) },
+      events: [
+        Object.assign({ name: 'Doa Bersama', date: 'Minggu, 14 Februari 2027', time: '09.00 – 10.00 WIB' }, lokasi),
+        Object.assign({ name: 'Syukuran & Jamuan', date: 'Minggu, 14 Februari 2027', time: '10.00 – 13.00 WIB' }, lokasi)
+      ],
+      rsvpCount: 64,
+      hadirStyle: this.state.hadir === 'ya' ? on : off,
+      tidakStyle: this.state.hadir === 'tidak' ? on : off,
+      jumlahWrap: this.state.hadir === 'ya' ? '' : 'display: none',
+      jumlah: this.state.jumlah,
+      pickHadir: () => this.setState({ hadir: 'ya' }),
+      pickTidak: () => this.setState({ hadir: 'tidak' }),
+      minus: () => this.setState({ jumlah: Math.max(1, this.state.jumlah - 1) }),
+      plus: () => this.setState({ jumlah: Math.min(5, this.state.jumlah + 1) }),
+      copy: () => this.setState({ copied: true }),
+      copyLabel: this.state.copied ? 'Nomor disalin ✓' : 'Salin nomor rekening',
+      toggleMusic: () => this.setState({ music: !this.state.music }),
+      musicCls: this.state.music ? 'k1-music on' : 'k1-music',
+      musicLabel: this.state.music ? 'Matikan musik' : 'Putar musik',
+      fotoAnak: foto.anak || '/_blob/bc2011cf82575261abced6dee6d93b64',
+      fotoAlt: foto.anak ? 'Foto Muhammad Haidar Al-Fatih' : 'Anak laki-laki berpeci hitam dan baju koko putih memeluk Al-Qur’an sambil tersenyum',
+      kadoStyle: fitur.kado ? '' : 'display: none',
+      coverCls: this.state.opened ? 'k1-cv open' : 'k1-cv',
+      bnavCls: this.state.opened ? 'k1-bwrap show' : 'k1-bwrap',
+      tab_anak: this.state.tab === 'anak' ? 'on' : '',
+      tab_acara: this.state.tab === 'acara' ? 'on' : '',
+      tab_lokasi: this.state.tab === 'lokasi' ? 'on' : '',
+      tab_galeri: this.state.tab === 'galeri' ? 'on' : '',
+      tab_ucapan: this.state.tab === 'ucapan' ? 'on' : '',
+      go_anak: () => this.go('anak'),
+      go_acara: () => this.go('acara'),
+      go_lokasi: () => this.go('lokasi'),
+      go_galeri: () => this.go('galeri'),
+      go_ucapan: () => this.go('ucapan'),
+      openLabel: this.state.opened ? 'Tutup (pratinjau)' : 'Buka Undangan',
+      toggleOpen: () => {
+        const opening = !this.state.opened;
+        this.setState({ opened: opening, music: opening });
+        clearTimeout(this.goTimer);
+        if (opening) this.goTimer = setTimeout(() => { try { const el = document.getElementById('k1-doa'); if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e) {} }, 1400);
+      },
+      wishes: [
+        { i: 'NH', n: 'Nurul Hidayah', t: 'Bandung', m: 'Barakallahu fiik, Haidar. Semoga jadi anak saleh dan berbakti kepada orang tua.' },
+        { i: 'AS', n: 'Agus Salim', t: 'Cimahi', m: 'Selamat Pak Fauzi dan Bu Siti! Semoga Haidar sehat selalu dan jadi kebanggaan keluarga.' },
+        { i: 'DW', n: 'Dewi Wulandari', t: 'Sumedang', m: 'Masya Allah, gagahnya. Semoga tumbuh jadi pembuka kebaikan seperti namanya.' }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>

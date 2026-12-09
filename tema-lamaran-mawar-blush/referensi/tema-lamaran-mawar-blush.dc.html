@@ -1,0 +1,384 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Tema Lamaran Mawar Blush (versi HP)</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@500;600;700&family=Allura&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+.k1{width:390px;background:#FBF3EF;font-family:'Nunito',system-ui,sans-serif;color:#3B2F2C;position:relative;overflow-x:clip}
+.k1 *{box-sizing:border-box}
+.k1 .sec{position:relative;padding:72px 24px;text-align:center}
+.k1 .kick{margin:0;font-size:12px;font-weight:800;letter-spacing:0.2em;text-transform:uppercase;color:#7A5F28}
+.k1 .disp{margin:0;font-family:'Allura',cursive;font-weight:400;line-height:1.2;color:#8A6A2C}
+.k1 .ar{margin:0;font-family:'Amiri',serif;color:#6B5120}
+.k1 .txt{margin:0;font-family:'Cormorant Garamond',serif;font-weight:600;font-size:18px;line-height:1.5;color:#5E4E4A}
+.k1 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 26px;border-radius:999px;border:0;background:#7A5F28;color:#FFFFFF;font-family:inherit;font-size:15px;font-weight:800;cursor:pointer;white-space:nowrap}
+.k1 .btn-o{background:transparent;color:#6B5120;border:1.5px solid #7A5F28}
+.k1 .card{position:relative;background:#FFFBF8;border:1.5px dashed #E0C69A;border-radius:26px;box-shadow:0 8px 22px rgba(150,110,90,0.12)}
+.k1 .row{display:flex;align-items:flex-start;justify-content:center;gap:8px;font-size:15px;line-height:1.5;color:#5E4E4A}
+.k1 .row svg{flex-shrink:0;margin-top:2px;color:#7A5F28}
+.k1 .cd{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.k1 .cd div{background:#FFFBF8;border:1.5px dashed #E0C69A;border-radius:22px;padding:14px 4px 10px;display:flex;flex-direction:column;gap:2px}
+.k1 .cd b{font-size:30px;font-weight:800;color:#7A5F28;line-height:1.1}
+.k1 .cd span{font-size:12px;font-weight:700;color:#5E4E4A}
+.k1 .stat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;width:100%}
+.k1 .stat div{background:#FFFBF8;border:1.5px dashed #E0C69A;border-radius:20px;padding:12px 6px;display:flex;flex-direction:column;align-items:center;gap:4px}
+.k1 .stat b{font-size:16px;font-weight:800;color:#3B2F2C}
+.k1 .stat span{font-size:12px;color:#5E4E4A}
+.k1 .field{width:100%;min-height:48px;border:1.5px solid #E6D5CC;border-radius:16px;background:#FFFFFF;padding:12px 14px;font-family:inherit;font-size:15px;color:#3B2F2C;text-align:left}
+.k1 .lbl{margin:0 0 6px;font-size:14px;font-weight:800;color:#3B2F2C;text-align:left}
+.k1 .gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.k1 .ph{border-radius:22px;background:linear-gradient(135deg,#F1D6CC,#E2B9AD);display:flex;align-items:center;justify-content:center}
+.k1-cv.open .k1-tw{animation-duration:1.2s}
+.k1-info{position:relative;background:#FFFBF8;border:1.5px solid #E0C69A;border-radius:20px;box-shadow:inset 0 0 0 3px #FFFBF8,inset 0 0 0 4px #EBD9B8,0 8px 20px rgba(150,110,90,.12);padding:14px 6px 12px;display:flex;flex-direction:column;align-items:center;gap:3px;text-align:center}
+.k1-name{margin:0;font-family:'Allura',cursive;font-weight:400;line-height:1;color:#9A7630;text-align:center}
+.k1-ser{font-family:'Cormorant Garamond',serif;font-weight:600}
+.k1-sp{position:absolute;z-index:3;width:22px;height:22px;animation:k1-tw 2.8s ease-in-out infinite}
+.k1-cv.open .k1-sp{animation-duration:1.2s}
+.k1-draw{stroke-dasharray:900;stroke-dashoffset:900;animation:k1-draw 3.2s ease forwards .4s}
+.k1-petal{position:absolute;z-index:6;top:-24px;width:12px;height:16px;border-radius:70% 30% 70% 30%;background:linear-gradient(135deg,#F7D9D2,#EBB9B0);opacity:0;pointer-events:none}
+.k1-cv.open .k1-petal{animation:k1-fall 7s linear infinite}
+.k1-petal:nth-of-type(1){left:12%;animation-delay:0s !important}.k1-petal:nth-of-type(2){left:30%;animation-delay:1.8s !important;width:10px}.k1-petal:nth-of-type(3){left:52%;animation-delay:.9s !important}.k1-petal:nth-of-type(4){left:70%;animation-delay:3.1s !important;width:9px}.k1-petal:nth-of-type(5){left:86%;animation-delay:2.2s !important}.k1-petal:nth-of-type(6){left:42%;animation-delay:4.4s !important;width:11px}
+@keyframes k1-draw{to{stroke-dashoffset:0}}
+@keyframes k1-fall{0%{opacity:0;transform:translate(0,0) rotate(0)}10%{opacity:.9}90%{opacity:.8}100%{opacity:0;transform:translate(40px,860px) rotate(300deg)}}
+.k1-bwrap{position:sticky;bottom:0;height:0;z-index:20}
+.k1-bnav{position:absolute;left:0;right:0;bottom:0;display:flex;padding:8px 6px calc(10px + env(safe-area-inset-bottom));background:rgba(255,252,244,0.96);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-radius:24px 24px 0 0;box-shadow:0 -8px 22px rgba(120,90,70,0.16);border-top:1.5px dashed #E0C69A;transform:translateY(110%);opacity:0;pointer-events:none;transition:transform .7s cubic-bezier(.2,.8,.2,1) 1s,opacity .5s ease 1s}
+.k1-bnav button{flex:1;border:0;background:none;color:#6A5A55;display:flex;flex-direction:column;align-items:center;gap:4px;font-family:inherit;font-size:10.5px;font-weight:800;letter-spacing:.02em;padding:4px 0;cursor:pointer;min-height:48px}
+.k1-bnav button span{width:44px;height:28px;border-radius:999px;display:flex;align-items:center;justify-content:center;transition:background .3s}
+.k1-bnav button span svg{width:19px;height:19px}
+.k1-bnav button.on{color:#6B5120}
+.k1-bnav button.on span{background:#EBD3C8;color:#6B5120}
+.k1-music{position:absolute;right:14px;bottom:92px;width:44px;height:44px;border-radius:999px;border:0;background:#7A5F28;color:#FBF3EF;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(60,80,30,0.28);cursor:pointer;opacity:0;transform:scale(.6);pointer-events:none;transition:opacity .5s ease 1.3s,transform .5s ease 1.3s}
+.k1-bwrap.show .k1-bnav{transform:none;opacity:1;pointer-events:auto}
+.k1-bwrap.show .k1-music{opacity:1;transform:none;pointer-events:auto}
+.k1-music.on svg{animation:k1-spin 4s linear infinite}
+@keyframes k1-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@keyframes k1-swing{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg)}}
+@keyframes k1-glowp{0%,100%{opacity:.5;transform:scale(.92)}50%{opacity:1;transform:scale(1.08)}}
+@keyframes k1-tw{0%,100%{opacity:.25;transform:scale(.6)}50%{opacity:1;transform:scale(1.15)}}
+@keyframes k1-in{from{opacity:0;transform:translateY(16px);filter:blur(4px)}to{opacity:1;transform:none;filter:none}}
+@keyframes k1-drop{from{opacity:0;transform:translateY(-24px)}to{opacity:1;transform:none}}
+@keyframes k1-rise{from{opacity:0;transform:translateY(40px) scale(.97)}to{opacity:1;transform:none}}
+@keyframes k1-pulse{0%{box-shadow:0 0 0 0 rgba(138,106,44,.45)}70%{box-shadow:0 0 0 16px rgba(138,106,44,0)}100%{box-shadow:0 0 0 0 rgba(138,106,44,0)}}
+@keyframes k1-spin{to{transform:rotate(360deg)}}
+@keyframes k1-breeze{0%,100%{transform:rotate(0)}50%{transform:rotate(1.6deg)}}
+@keyframes k1-beat{0%,100%{transform:scale(1)}50%{transform:scale(1.14)}}
+@keyframes k1-bob{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-4px) rotate(1.5deg)}}
+.k1-swing{transform-box:view-box;animation:k1-swing 4s ease-in-out infinite}
+.k1-swing>g{transform-box:fill-box}
+.k1-lampglow{transform-box:fill-box;transform-origin:50% 50%;animation:k1-glowp 3s ease-in-out infinite}
+.k1-tw{transform-box:fill-box;transform-origin:50% 50%;animation:k1-tw 2.6s ease-in-out infinite}
+.k1-drop{animation:k1-drop 1.4s cubic-bezier(.2,.7,.2,1) both}
+.k1-in{animation:k1-in 1.1s cubic-bezier(.2,.7,.2,1) both}
+.k1-breeze{transform-origin:0 0;animation:k1-breeze 7s ease-in-out infinite}
+.k1-breeze-r{transform-origin:100% 0;animation:k1-breeze 7s ease-in-out infinite reverse}
+.k1-bob{transform-origin:50% 100%;animation:k1-bob 3.6s ease-in-out infinite}
+.k1-beat{display:inline-block;animation:k1-beat 1.6s ease-in-out infinite}
+.k1-pulse{animation:k1-pulse 2.2s ease-out infinite}
+@supports (animation-timeline: view()){.k1 .rv{animation:k1-rise linear both;animation-timeline:view();animation-range:entry 5% cover 28%}}
+@media (prefers-reduced-motion: reduce){.k1 *,.k1 *::before{animation:none !important;transition:none !important}}
+</style>
+</helmet>
+<div class="k1">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<path id="k1-star" d="M0 -6 L1.5 -1.5 L6 0 L1.5 1.5 L0 6 L-1.5 1.5 L-6 0 L-1.5 -1.5Z"></path>
+<path id="k1-heart" d="M0 5 C-8 -1 -5 -8 0 -3 C5 -8 8 -1 0 5Z"></path>
+<g id="k1-leaf"><path d="M0 0 C5 -8 18 -9 26 0 C18 9 5 8 0 0Z"></path><path d="M2 0 H22" stroke="rgba(255,255,255,0.45)" stroke-width="0.7" fill="none"></path></g>
+<g id="k1-daisy"><g fill="#FFFFFF" stroke="#EADFC4" stroke-width="0.6"><ellipse cx="0" cy="-5" rx="2.6" ry="4.4"></ellipse><ellipse cx="0" cy="-5" rx="2.6" ry="4.4" transform="rotate(60)"></ellipse><ellipse cx="0" cy="-5" rx="2.6" ry="4.4" transform="rotate(120)"></ellipse><ellipse cx="0" cy="-5" rx="2.6" ry="4.4" transform="rotate(180)"></ellipse><ellipse cx="0" cy="-5" rx="2.6" ry="4.4" transform="rotate(240)"></ellipse><ellipse cx="0" cy="-5" rx="2.6" ry="4.4" transform="rotate(300)"></ellipse></g><circle r="2.4" fill="#B8923F"></circle></g>
+<radialGradient id="k1-glow"><stop offset="0" stop-color="#FFE7A0" stop-opacity="0.85"></stop><stop offset="1" stop-color="#FFE7A0" stop-opacity="0"></stop></radialGradient>
+<linearGradient id="k1-lampbody" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF4D0"></stop><stop offset="1" stop-color="#EDBE5E"></stop></linearGradient>
+</defs></svg>
+
+<!-- 1. COVER -->
+<section class="{{coverCls}}" style="position: relative; height: 940px; overflow: hidden; background: radial-gradient(ellipse 240px 220px at 0 0, #F5DDD6 0, rgba(245,221,214,0) 100%), radial-gradient(ellipse 260px 300px at 100% 38%, #F6E2DB 0, rgba(246,226,219,0) 100%), radial-gradient(ellipse 260px 260px at 0 70%, #F7E3DC 0, rgba(247,227,220,0) 100%), radial-gradient(ellipse 280px 220px at 100% 100%, #F6DFD7 0, rgba(246,223,215,0) 100%), #FBF3EF">
+<div style="position: absolute; z-index: 1; left: 0; top: 0"><svg width="200" height="150" viewBox="0 0 200 150" aria-hidden="true" style="display:block;overflow:visible;"><path class="k1-draw" d="M-4 100 C40 90 70 40 150 20 C175 14 196 6 210 -4" fill="none" stroke="#C9A55A" stroke-width="1.1"></path><path class="k1-draw" d="M-4 128 C50 120 90 60 170 36 C190 30 205 22 214 14" fill="none" stroke="#C9A55A" stroke-width="0.8" opacity=".7"></path></svg></div>
+<div style="position: absolute; z-index: 1; right: -30px; bottom: -34px"><svg width="200" height="170" viewBox="0 0 200 170" aria-hidden="true" style="display:block;overflow:visible;"><path class="k1-draw" d="M204 20 C150 40 120 110 60 150 C40 164 20 172 -6 176" fill="none" stroke="#C9A55A" stroke-width="1.1"></path><path class="k1-draw" d="M206 60 C160 76 140 130 100 158 C86 168 70 174 56 178" fill="none" stroke="#C9A55A" stroke-width="0.8" opacity=".7"></path></svg></div>
+<span class="k1-petal"></span><span class="k1-petal"></span><span class="k1-petal"></span><span class="k1-petal"></span><span class="k1-petal"></span><span class="k1-petal"></span>
+<img class="k1-breeze-r k1-in" src="/_blob/7041a247b3ee3e8cf150ea56c2bbd46e" alt="" width="196" height="326" style="position: absolute; z-index: 2; right: 0; top: 0; display: block; animation-delay: .2s">
+<img class="k1-in" src="/_blob/a9f7fe0d5f279cba25c4379efe05b74b" alt="" width="170" height="135" style="position: absolute; z-index: 2; left: 44px; top: 30px; display: block; animation-delay: .5s">
+<div class="k1-sp" style="left: 290px; top: 118px; animation-delay: -.6s"><svg width="100%" height="100%" viewBox="-8 -8 16 16" aria-hidden="true" style="display:block"><path d="M0 -6 L1.5 -1.5 L6 0 L1.5 1.5 L0 6 L-1.5 1.5 L-6 0 L-1.5 -1.5Z" fill="#C9A55A"></path></svg></div>
+<div class="k1-sp" style="left: 28px; top: 520px; animation-delay: -1.4s; width: 16px; height: 16px"><svg width="100%" height="100%" viewBox="-8 -8 16 16" aria-hidden="true" style="display:block"><path d="M0 -6 L1.5 -1.5 L6 0 L1.5 1.5 L0 6 L-1.5 1.5 L-6 0 L-1.5 -1.5Z" fill="#C9A55A"></path></svg></div>
+<div class="k1-sp" style="left: 340px; top: 250px; animation-delay: -2s; width: 14px; height: 14px"><svg width="100%" height="100%" viewBox="-8 -8 16 16" aria-hidden="true" style="display:block"><path d="M0 -6 L1.5 -1.5 L6 0 L1.5 1.5 L0 6 L-1.5 1.5 L-6 0 L-1.5 -1.5Z" fill="#C9A55A"></path></svg></div>
+<div class="k1-sp" style="left: 100px; top: 858px; animation-delay: -.9s; width: 18px; height: 18px"><svg width="100%" height="100%" viewBox="-8 -8 16 16" aria-hidden="true" style="display:block"><path d="M0 -6 L1.5 -1.5 L6 0 L1.5 1.5 L0 6 L-1.5 1.5 L-6 0 L-1.5 -1.5Z" fill="#C9A55A"></path></svg></div>
+<p class="k1-ser k1-in" style="position: absolute; z-index: 4; left: 0; right: 0; top: 178px; margin: 0; text-align: center; font-size: 13px; letter-spacing: .2em; color: #7A5F28; animation-delay: .8s">THE ENGAGEMENT OF</p>
+<p class="k1-name k1-in" style="position: absolute; z-index: 4; left: 0; right: 0; top: 200px; font-size: 92px; animation-delay: 1s">Rian</p>
+<p class="k1-name k1-in" style="position: absolute; z-index: 4; left: 0; right: 0; top: 282px; font-size: 44px; animation-delay: 1.2s">&amp;</p>
+<p class="k1-name k1-in" style="position: absolute; z-index: 4; left: 0; right: 0; top: 318px; font-size: 92px; animation-delay: 1.3s">Amira</p>
+<p class="k1-ser k1-in" style="position: absolute; z-index: 4; left: 0; right: 0; top: 428px; margin: 0; text-align: center; font-size: 28px; font-weight: 700; color: #8A6A2C; animation-delay: 1.5s">Lamaran</p>
+<div class="k1-in k1-ser" style="position: absolute; z-index: 4; left: 40px; right: 40px; top: 476px; text-align: center; font-size: 17px; line-height: 1.5; color: #3B2F2C; animation-delay: 1.6s"><b style="font-size: 20px; font-weight: 700">Minggu, 17 Januari 2027</b><br>Pukul 09.00 WIB – Selesai<br>Bertempat di Kediaman Mempelai Wanita<br>Bandung, Jawa Barat</div>
+<p class="k1-ser k1-in" style="position: absolute; z-index: 4; left: 50px; right: 50px; top: 600px; margin: 0; text-align: center; font-size: 17px; line-height: 1.5; color: #3B2F2C; animation-delay: 1.7s">Dengan penuh rasa syukur, kami mengundang Bapak/Ibu/Saudara/i untuk menghadiri acara lamaran kami.</p>
+<div class="k1-in" style="position: absolute; z-index: 4; left: 100px; top: 678px; animation-delay: 1.8s"><svg width="190" height="22" viewBox="0 0 190 22" aria-hidden="true" style="display:block;margin:0 auto"><path d="M6 11 H72 M118 11 H184" stroke="#B8923F" stroke-width="1" stroke-linecap="round"></path><g fill="#C9A55A"><circle cx="4" cy="11" r="1.6"></circle><circle cx="186" cy="11" r="1.6"></circle><ellipse cx="82" cy="8" rx="6" ry="2.4" transform="rotate(-25 82 8)"></ellipse><ellipse cx="108" cy="8" rx="6" ry="2.4" transform="rotate(25 108 8)"></ellipse><ellipse cx="82" cy="14" rx="6" ry="2.4" transform="rotate(25 82 14)"></ellipse><ellipse cx="108" cy="14" rx="6" ry="2.4" transform="rotate(-25 108 14)"></ellipse></g><g transform="translate(95 11)"><g fill="#F3D9D1" stroke="#B8923F" stroke-width="0.8"><ellipse cx="0" cy="-4.4" rx="2.6" ry="3.6"></ellipse><ellipse cx="0" cy="-4.4" rx="2.6" ry="3.6" transform="rotate(72)"></ellipse><ellipse cx="0" cy="-4.4" rx="2.6" ry="3.6" transform="rotate(144)"></ellipse><ellipse cx="0" cy="-4.4" rx="2.6" ry="3.6" transform="rotate(216)"></ellipse><ellipse cx="0" cy="-4.4" rx="2.6" ry="3.6" transform="rotate(288)"></ellipse></g><circle r="2" fill="#C9A55A"></circle></g></svg></div>
+<div style="position: absolute; left: 24px; right: 24px; z-index: 7; top: 706px; display: flex; flex-direction: column; align-items: center; gap: 10px">
+<div class="card k1-in" style="width: 100%; padding: 12px 16px; display: flex; flex-direction: column; gap: 1px; animation-delay: 1.9s">
+<p style="margin: 0; font-size: 12.5px; color: #5E4E4A">Kepada Yth. Bapak/Ibu/Saudara/i</p>
+<p style="margin: 0; font-size: 17px; font-weight: 800; color: #3B2F2C">Ibu Siti Rahmawati &amp; Keluarga</p>
+</div>
+<div class="k1-in" style="animation-delay: 2.1s"><button class="btn k1-pulse" onClick="{{toggleOpen}}" style="min-width: 210px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18v12H3zM3 7l9 6 9-6"></path></svg> {{openLabel}}</button></div>
+</div>
+<img src="/_blob/2b9b7f30432ab03ba56eadcbc4f8a987" alt="" width="176" height="235" style="position: absolute; z-index: 2; left: 0; bottom: 0; display: block">
+<p class="k1-ser k1-in" style="position: absolute; z-index: 5; left: 126px; right: 16px; top: 856px; margin: 0; text-align: center; font-size: 16px; line-height: 1.45; color: #3B2F2C; animation-delay: 2.2s">Kami yang berbahagia,<br><b style="font-weight: 700">Keluarga Besar Rian &amp; Amira</b></p>
+</section>
+
+<!-- 2. DOA -->
+<section id="k1-doa" class="sec" style="background: #F7E6DF; padding-top: 84px; padding-bottom: 76px">
+<svg width="390" height="28" viewBox="0 0 390 28" aria-hidden="true" style="display:block;position:absolute;left:0;top:-27px"><path d="M0 28 V14 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 V28Z" fill="#F7E6DF"></path></svg>
+<div style="position: absolute; left: 0; top: 0; opacity: .9"><svg width="200" height="80" viewBox="0 0 200 80" aria-hidden="true" style="display:block;overflow:visible;"><g ><path d="M-6 0 Q40 6 96 34" fill="none" stroke="#8FB09E" stroke-width="1.6" stroke-linecap="round"></path><use href="#k1-leaf" fill="#5F8575" opacity="1" transform="translate(7.3 2.2) rotate(-43) scale(1.1)"></use><use href="#k1-leaf" fill="#9DBBAB" opacity="0.9" transform="translate(7.3 2.2) rotate(59.3) scale(1.2)"></use><use href="#k1-leaf" fill="#5F8575" opacity="0.8" transform="translate(21.1 5.2) rotate(-22) scale(0.9)"></use><use href="#k1-leaf" fill="#7FA592" opacity="0.9" transform="translate(21.1 5.2) rotate(56.2) scale(0.9)"></use><use href="#k1-leaf" fill="#5F8575" opacity="0.8" transform="translate(35.3 9.2) rotate(-39) scale(0.8)"></use><use href="#k1-leaf" fill="#BFD3C7" opacity="0.8" transform="translate(35.3 9.2) rotate(66) scale(0.8)"></use><use href="#k1-leaf" fill="#7FA592" opacity="0.9" transform="translate(49.8 14) rotate(-18.5) scale(0.8)"></use><use href="#k1-leaf" fill="#9DBBAB" opacity="0.9" transform="translate(49.8 14) rotate(64.7) scale(0.8)"></use><use href="#k1-leaf" fill="#9DBBAB" opacity="0.9" transform="translate(64.8 19.8) rotate(-35.1) scale(0.6)"></use><use href="#k1-leaf" fill="#7FA592" opacity="0.8" transform="translate(64.8 19.8) rotate(81.5) scale(0.7)"></use><use href="#k1-leaf" fill="#9DBBAB" opacity="1" transform="translate(80.2 26.4) rotate(-33) scale(0.5)"></use><use href="#k1-leaf" fill="#5F8575" opacity="0.9" transform="translate(80.2 26.4) rotate(70) scale(0.6)"></use><use href="#k1-leaf" fill="#9DBBAB" transform="translate(96 34) rotate(26.6) scale(0.7)"></use></g></svg></div>
+<div style="position: absolute; right: 0; top: 0; opacity: .9; width: 200px"><svg width="200" height="80" viewBox="0 0 200 80" aria-hidden="true" style="display:block;overflow:visible;"><g transform="translate(200 0) scale(-1 1)"><path d="M-6 0 Q40 6 96 34" fill="none" stroke="#8FB09E" stroke-width="1.6" stroke-linecap="round"></path><use href="#k1-leaf" fill="#5F8575" opacity="1" transform="translate(7.3 2.2) rotate(-43) scale(1.1)"></use><use href="#k1-leaf" fill="#9DBBAB" opacity="0.9" transform="translate(7.3 2.2) rotate(59.3) scale(1.2)"></use><use href="#k1-leaf" fill="#5F8575" opacity="0.8" transform="translate(21.1 5.2) rotate(-22) scale(0.9)"></use><use href="#k1-leaf" fill="#7FA592" opacity="0.9" transform="translate(21.1 5.2) rotate(56.2) scale(0.9)"></use><use href="#k1-leaf" fill="#5F8575" opacity="0.8" transform="translate(35.3 9.2) rotate(-39) scale(0.8)"></use><use href="#k1-leaf" fill="#BFD3C7" opacity="0.8" transform="translate(35.3 9.2) rotate(66) scale(0.8)"></use><use href="#k1-leaf" fill="#7FA592" opacity="0.9" transform="translate(49.8 14) rotate(-18.5) scale(0.8)"></use><use href="#k1-leaf" fill="#9DBBAB" opacity="0.9" transform="translate(49.8 14) rotate(64.7) scale(0.8)"></use><use href="#k1-leaf" fill="#9DBBAB" opacity="0.9" transform="translate(64.8 19.8) rotate(-35.1) scale(0.6)"></use><use href="#k1-leaf" fill="#7FA592" opacity="0.8" transform="translate(64.8 19.8) rotate(81.5) scale(0.7)"></use><use href="#k1-leaf" fill="#9DBBAB" opacity="1" transform="translate(80.2 26.4) rotate(-33) scale(0.5)"></use><use href="#k1-leaf" fill="#5F8575" opacity="0.9" transform="translate(80.2 26.4) rotate(70) scale(0.6)"></use><use href="#k1-leaf" fill="#9DBBAB" transform="translate(96 34) rotate(26.6) scale(0.7)"></use></g></svg></div>
+<div style="position: relative; display: flex; flex-direction: column; gap: 18px; align-items: center; padding-top: 24px">
+<svg width="190" height="16" viewBox="0 0 190 16" aria-hidden="true" style="display:block;margin:0 auto"><path d="M4 8 H78" stroke="#8A6A2C" stroke-width="1.3" stroke-linecap="round"></path><path d="M112 8 H186" stroke="#8A6A2C" stroke-width="1.3" stroke-linecap="round"></path><path d="M95 1 L101 8 L95 15 L89 8Z" fill="#B8923F"></path><path d="M82 8 l6 0 M102 8 l6 0" stroke="#8A6A2C" stroke-width="1.3"></path></svg>
+<p class="ar rv" dir="rtl" lang="ar" style="font-size: 24px; line-height: 2.1">وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُمْ مِنْ أَنْفُسِكُمْ أَزْوَاجًا لِتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُمْ مَوَدَّةً وَرَحْمَةً</p>
+<p class="txt" style="color: #3B2F2C">“Di antara tanda-tanda kekuasaan-Nya ialah Dia menciptakan pasangan-pasangan untukmu dari jenismu sendiri agar kamu merasa tenteram kepadanya, dan Dia menjadikan di antaramu rasa kasih dan sayang.”</p>
+<p style="margin: 0; font-size: 14px; font-weight: 800; letter-spacing: 0.08em; color: #7A5F28">QS. Ar-Rum: 21</p>
+<svg width="190" height="16" viewBox="0 0 190 16" aria-hidden="true" style="display:block;margin:0 auto"><path d="M4 8 H78" stroke="#8A6A2C" stroke-width="1.3" stroke-linecap="round"></path><path d="M112 8 H186" stroke="#8A6A2C" stroke-width="1.3" stroke-linecap="round"></path><path d="M95 1 L101 8 L95 15 L89 8Z" fill="#B8923F"></path><path d="M82 8 l6 0 M102 8 l6 0" stroke="#8A6A2C" stroke-width="1.3"></path></svg>
+</div>
+</section>
+
+<!-- 3. MEMPELAI -->
+<section id="k1-mempelai" class="sec" style="background: #FBF3EF; padding-top: 80px; padding-bottom: 64px">
+<svg width="390" height="28" viewBox="0 0 390 28" aria-hidden="true" style="display:block;position:absolute;left:0;top:-27px"><path d="M0 28 V14 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 V28Z" fill="#FBF3EF"></path></svg>
+<div style="position: relative; display: flex; flex-direction: column; gap: 14px; align-items: center">
+<p style="margin: 0; font-size: 13px; font-weight: 800; color: #3B2F2C">Assalamu’alaikum Warahmatullahi Wabarakatuh</p>
+<p class="txt" style="max-width: 310px">Dengan memohon rahmat dan ridha Allah SWT, kami bermaksud melangsungkan acara lamaran putra-putri kami:</p>
+<div class="card rv" style="width: 100%; padding: 26px 20px; display: flex; flex-direction: column; align-items: center; gap: 6px">
+<div style="width: 86px; height: 86px; border-radius: 999px; background: linear-gradient(135deg, #F7E6DF, #EBD3C8); border: 1.5px solid #E0C69A; display: flex; align-items: center; justify-content: center; font-family: 'Allura', cursive; font-size: 54px; line-height: 1; color: #8A6A2C; padding-top: 8px">R</div>
+<p class="disp" style="font-size: 44px; margin-top: 4px">Rian Pratama</p>
+<p class="txt">Putra dari<br>Bapak Hendra Pratama<br>&amp; Ibu Lestari Wulandari</p>
+</div>
+<p class="disp" style="font-size: 44px">&amp;</p>
+<div class="card rv" style="width: 100%; padding: 26px 20px; display: flex; flex-direction: column; align-items: center; gap: 6px">
+<div style="width: 86px; height: 86px; border-radius: 999px; background: linear-gradient(135deg, #F7E6DF, #EBD3C8); border: 1.5px solid #E0C69A; display: flex; align-items: center; justify-content: center; font-family: 'Allura', cursive; font-size: 54px; line-height: 1; color: #8A6A2C; padding-top: 8px">A</div>
+<p class="disp" style="font-size: 44px; margin-top: 4px">Amira Salsabila</p>
+<p class="txt">Putri dari<br>Bapak Dedi Kurniawan<br>&amp; Ibu Nurhayati</p>
+</div>
+</div>
+</section>
+
+<!-- 4. HITUNG MUNDUR -->
+<section id="k1-acara" class="sec" style="background: #F7E6DF; padding-top: 80px; padding-bottom: 64px">
+<svg width="390" height="28" viewBox="0 0 390 28" aria-hidden="true" style="display:block;position:absolute;left:0;top:-27px"><path d="M0 28 V14 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 V28Z" fill="#F7E6DF"></path></svg>
+<div style="position: relative; display: flex; flex-direction: column; gap: 18px; align-items: center">
+<p class="kick">Menuju hari lamaran</p>
+<p class="disp" style="font-size: 44px; margin-top: -4px">Insya Allah</p>
+<div class="cd rv" style="width: 100%">
+<div><b>{{cd.d}}</b><span>Hari</span></div>
+<div><b>{{cd.h}}</b><span>Jam</span></div>
+<div><b>{{cd.m}}</b><span>Menit</span></div>
+<div><b>{{cd.s}}</b><span>Detik</span></div>
+</div>
+<p style="margin: 0; font-size: 17px; font-weight: 800; color: #6B5120">Minggu, 17 Januari 2027</p>
+<button class="btn btn-o"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16v14H4zM4 10h16M8 3v4M16 3v4"></path></svg> Simpan ke Kalender</button>
+</div>
+</section>
+
+<!-- 5. ACARA -->
+<section id="k1-lokasi" class="sec" style="background: #FBF3EF; padding-top: 80px; padding-bottom: 72px">
+<svg width="390" height="28" viewBox="0 0 390 28" aria-hidden="true" style="display:block;position:absolute;left:0;top:-27px"><path d="M0 28 V14 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 V28Z" fill="#FBF3EF"></path></svg>
+<div style="position: relative; display: flex; flex-direction: column; gap: 22px; align-items: center">
+<p class="kick">Rangkaian acara</p>
+<p class="disp" style="font-size: 42px; margin-top: -6px">Waktu &amp; Tempat</p>
+<sc-for list="{{events}}" as="ev" hint-placeholder-count="2">
+<div class="card rv" style="width: 100%; padding: 26px 20px 24px; display: flex; flex-direction: column; align-items: center; gap: 10px">
+<p class="disp" style="font-size: 31px">{{ev.name}}</p>
+<svg width="190" height="16" viewBox="0 0 190 16" aria-hidden="true" style="display:block;margin:0 auto"><path d="M4 8 H78" stroke="#B8923F" stroke-width="1.3" stroke-linecap="round"></path><path d="M112 8 H186" stroke="#B8923F" stroke-width="1.3" stroke-linecap="round"></path><path d="M95 1 L101 8 L95 15 L89 8Z" fill="#B8923F"></path><path d="M82 8 l6 0 M102 8 l6 0" stroke="#B8923F" stroke-width="1.3"></path></svg>
+<div class="row"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16v14H4zM4 10h16M8 3v4M16 3v4"></path></svg><span>{{ev.date}}</span></div>
+<div class="row"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21a9 9 0 100-18 9 9 0 000 18zM12 7v5l3 2"></path></svg><span>{{ev.time}}</span></div>
+<div class="row" style="margin-top: 4px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.5-7-11a7 7 0 0114 0c0 4.5-7 11-7 11zM12 12.5a2.5 2.5 0 100-5 2.5 2.5 0 000 5z"></path></svg><span><b style="color: #3B2F2C">{{ev.place}}</b><br>{{ev.addr}}</span></div>
+<button class="btn btn-o" style="margin-top: 8px">Lihat Lokasi</button>
+</div>
+</sc-for>
+</div>
+</section>
+
+<!-- 6. GALERI -->
+<section id="k1-galeri" class="sec" style="background: #F7E6DF; padding-top: 80px; padding-bottom: 72px">
+<svg width="390" height="28" viewBox="0 0 390 28" aria-hidden="true" style="display:block;position:absolute;left:0;top:-27px"><path d="M0 28 V14 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 V28Z" fill="#F7E6DF"></path></svg>
+<div style="position: relative; display: flex; flex-direction: column; gap: 18px; align-items: center">
+<p class="kick">Galeri</p>
+<p class="disp" style="font-size: 42px; margin-top: -6px">Momen Kami</p>
+<p class="txt">Potret kebahagiaan kami menuju hari yang baik.</p>
+<div class="gal rv" style="width: 100%">
+<div style="display: flex; flex-direction: column; gap: 10px"><div class="ph" style="height: 230px; border-radius: 90px 90px 22px 22px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4zM12 16a3 3 0 100-6 3 3 0 000 6z"></path></svg></div><div class="ph" style="height: 150px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4zM12 16a3 3 0 100-6 3 3 0 000 6z"></path></svg></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px"><div class="ph" style="height: 150px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4zM12 16a3 3 0 100-6 3 3 0 000 6z"></path></svg></div><div class="ph" style="height: 230px; border-radius: 90px 90px 22px 22px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4zM12 16a3 3 0 100-6 3 3 0 000 6z"></path></svg></div></div>
+</div>
+</div>
+</section>
+
+<!-- 7. RSVP -->
+<section class="sec" style="background: #FBF3EF; padding-top: 80px; padding-bottom: 56px">
+<svg width="390" height="28" viewBox="0 0 390 28" aria-hidden="true" style="display:block;position:absolute;left:0;top:-27px"><path d="M0 28 V14 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 V28Z" fill="#FBF3EF"></path></svg>
+<div style="position: relative; display: flex; flex-direction: column; gap: 16px; align-items: center">
+<p class="kick">Konfirmasi kehadiran</p>
+<p class="disp" style="font-size: 42px; margin-top: -6px">RSVP</p>
+<p class="txt"><b style="color: #3B2F2C">{{rsvpCount}} tamu</b> sudah konfirmasi. Mohon kabari kami juga, ya.</p>
+<div class="card rv" style="width: 100%; padding: 20px; display: flex; flex-direction: column; gap: 16px">
+<div><p class="lbl">Nama</p><div class="field">Ibu Siti Rahmawati &amp; Keluarga</div></div>
+<div><p class="lbl">Apakah Anda akan hadir?</p>
+<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px">
+<button onClick="{{pickHadir}}" style="{{hadirStyle}}">Insya Allah hadir</button>
+<button onClick="{{pickTidak}}" style="{{tidakStyle}}">Belum bisa hadir</button>
+</div></div>
+<div style="{{jumlahWrap}}"><p class="lbl">Jumlah yang hadir</p>
+<div style="display: flex; align-items: center; justify-content: space-between; border: 1.5px solid #E6D5CC; border-radius: 16px; padding: 6px; background: #FFFFFF">
+<button onClick="{{minus}}" aria-label="Kurangi" style="width: 44px; height: 44px; border-radius: 12px; border: 0; background: #F7E6DF; color: #6B5120; font-size: 22px; font-weight: 700; cursor: pointer">−</button>
+<span style="font-size: 17px; font-weight: 800">{{jumlah}} orang</span>
+<button onClick="{{plus}}" aria-label="Tambah" style="width: 44px; height: 44px; border-radius: 12px; border: 0; background: #F7E6DF; color: #6B5120; font-size: 22px; font-weight: 700; cursor: pointer">+</button>
+</div></div>
+<button class="btn" style="width: 100%">Kirim Konfirmasi</button>
+</div>
+</div>
+</section>
+
+<!-- 8. KADO -->
+<section id="k1-kado" class="sec" style="background: #F7E6DF; padding-top: 80px; padding-bottom: 64px; {{kadoStyle}}">
+<svg width="390" height="28" viewBox="0 0 390 28" aria-hidden="true" style="display:block;position:absolute;left:0;top:-27px"><path d="M0 28 V14 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 V28Z" fill="#F7E6DF"></path></svg>
+<div style="position: relative; display: flex; flex-direction: column; gap: 16px; align-items: center">
+<p class="kick">Tanda kasih</p>
+<p class="disp" style="font-size: 36px; margin-top: -6px">Tanda Kasih</p>
+<p class="txt">Doa restu Anda adalah hadiah terindah bagi kami. Bila ingin memberi tanda kasih, bisa melalui:</p>
+<div class="rv" style="width: 100%; border-radius: 26px; background: linear-gradient(135deg, #8A6A2C, #7A5F28); padding: 20px; text-align: left; position: relative; overflow: hidden; box-shadow: 0 12px 26px rgba(79,107,49,0.28)">
+<div style="position: relative; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; align-items: center; justify-content: space-between"><span style="font-size: 15px; font-weight: 800; color: #FFFFFF">Bank Syariah Indonesia</span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F2D48A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10h18v4H3zM5 14h14v7H5zM12 10v11M12 10c-2-4-7-4-6-1 1 2 6 1 6 1zM12 10c2-4 7-4 6-1-1 2-6 1-6 1z"></path></svg></div>
+<span style="font-size: 24px; font-weight: 800; letter-spacing: 0.08em; color: #F2D9A0">7234 5678 90</span>
+<span style="font-size: 14px; color: #FFFFFF">a.n. Dedi Kurniawan</span>
+<button onClick="{{copy}}" style="align-self: flex-start; min-height: 44px; padding: 10px 18px; border-radius: 999px; border: 0; background: #F2D9A0; color: #6B5120; font-family: inherit; font-size: 14px; font-weight: 800; cursor: pointer">{{copyLabel}}</button>
+</div>
+</div>
+<div class="card" style="width: 100%; padding: 16px; text-align: left; display: flex; flex-direction: column; gap: 4px">
+<p style="margin: 0; font-size: 15px; font-weight: 800">Kirim kado fisik</p>
+<p style="margin: 0; font-size: 14px; line-height: 1.6; color: #5E4E4A">Kediaman Mempelai Wanita, Bandung, Jawa Barat (Penerima: Nurhayati)</p>
+</div>
+</div>
+</section>
+
+<!-- 9. UCAPAN -->
+<section id="k1-ucapan" class="sec" style="background: #FBF3EF; padding-top: 80px; padding-bottom: 64px">
+<svg width="390" height="28" viewBox="0 0 390 28" aria-hidden="true" style="display:block;position:absolute;left:0;top:-27px"><path d="M0 28 V14 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 V28Z" fill="#FBF3EF"></path></svg>
+<div style="position: relative; display: flex; flex-direction: column; gap: 16px; align-items: center">
+<p class="kick">Doa untuk Kami</p>
+<p class="disp" style="font-size: 39px; margin-top: -6px">Ucapan &amp; Doa</p>
+<div class="card rv" style="width: 100%; padding: 20px; display: flex; flex-direction: column; gap: 12px; text-align: left">
+<div class="field" style="color: #756560">Nama Anda</div>
+<div class="field" style="min-height: 88px; color: #756560">Tulis doa untuk Rian &amp; Amira…</div>
+<button class="btn" style="width: 100%">Kirim Doa</button>
+</div>
+<div class="card rv" style="width: 100%; padding: 6px 18px; text-align: left">
+<sc-for list="{{wishes}}" as="w" hint-placeholder-count="3">
+<div style="display: flex; gap: 12px; padding: 14px 0; border-bottom: 1px dashed #E0C69A">
+<span style="flex-shrink: 0; width: 40px; height: 40px; border-radius: 999px; background: #F7E6DF; color: #6B5120; font-weight: 800; display: flex; align-items: center; justify-content: center">{{w.i}}</span>
+<div style="display: flex; flex-direction: column; gap: 3px"><span style="font-size: 15px; font-weight: 800">{{w.n}} <span style="font-size: 12px; font-weight: 700; color: #5E4E4A">· {{w.t}}</span></span><span style="font-size: 15px; line-height: 1.6; color: #5E4E4A">{{w.m}}</span></div>
+</div>
+</sc-for>
+</div>
+</div>
+</section>
+
+<!-- 10. PENUTUP -->
+<section style="position: relative; background: #F7E6DF; padding: 84px 0 0; text-align: center">
+<svg width="390" height="28" viewBox="0 0 390 28" aria-hidden="true" style="display:block;position:absolute;left:0;top:-27px"><path d="M0 28 V14 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 a13 13 0 0 1 26 0 V28Z" fill="#F7E6DF"></path></svg>
+<div style="position: absolute; left: 0; top: 0; opacity: .9"><svg width="200" height="80" viewBox="0 0 200 80" aria-hidden="true" style="display:block;overflow:visible;"><g ><path d="M-6 0 Q40 6 96 34" fill="none" stroke="#8FB09E" stroke-width="1.6" stroke-linecap="round"></path><use href="#k1-leaf" fill="#5F8575" opacity="1" transform="translate(7.3 2.2) rotate(-43) scale(1.1)"></use><use href="#k1-leaf" fill="#9DBBAB" opacity="0.9" transform="translate(7.3 2.2) rotate(59.3) scale(1.2)"></use><use href="#k1-leaf" fill="#5F8575" opacity="0.8" transform="translate(21.1 5.2) rotate(-22) scale(0.9)"></use><use href="#k1-leaf" fill="#7FA592" opacity="0.9" transform="translate(21.1 5.2) rotate(56.2) scale(0.9)"></use><use href="#k1-leaf" fill="#5F8575" opacity="0.8" transform="translate(35.3 9.2) rotate(-39) scale(0.8)"></use><use href="#k1-leaf" fill="#BFD3C7" opacity="0.8" transform="translate(35.3 9.2) rotate(66) scale(0.8)"></use><use href="#k1-leaf" fill="#7FA592" opacity="0.9" transform="translate(49.8 14) rotate(-18.5) scale(0.8)"></use><use href="#k1-leaf" fill="#9DBBAB" opacity="0.9" transform="translate(49.8 14) rotate(64.7) scale(0.8)"></use><use href="#k1-leaf" fill="#9DBBAB" opacity="0.9" transform="translate(64.8 19.8) rotate(-35.1) scale(0.6)"></use><use href="#k1-leaf" fill="#7FA592" opacity="0.8" transform="translate(64.8 19.8) rotate(81.5) scale(0.7)"></use><use href="#k1-leaf" fill="#9DBBAB" opacity="1" transform="translate(80.2 26.4) rotate(-33) scale(0.5)"></use><use href="#k1-leaf" fill="#5F8575" opacity="0.9" transform="translate(80.2 26.4) rotate(70) scale(0.6)"></use><use href="#k1-leaf" fill="#9DBBAB" transform="translate(96 34) rotate(26.6) scale(0.7)"></use></g></svg></div>
+<div style="position: absolute; right: 0; top: 0; opacity: .9; width: 200px"><svg width="200" height="80" viewBox="0 0 200 80" aria-hidden="true" style="display:block;overflow:visible;"><g transform="translate(200 0) scale(-1 1)"><path d="M-6 0 Q40 6 96 34" fill="none" stroke="#8FB09E" stroke-width="1.6" stroke-linecap="round"></path><use href="#k1-leaf" fill="#5F8575" opacity="1" transform="translate(7.3 2.2) rotate(-43) scale(1.1)"></use><use href="#k1-leaf" fill="#9DBBAB" opacity="0.9" transform="translate(7.3 2.2) rotate(59.3) scale(1.2)"></use><use href="#k1-leaf" fill="#5F8575" opacity="0.8" transform="translate(21.1 5.2) rotate(-22) scale(0.9)"></use><use href="#k1-leaf" fill="#7FA592" opacity="0.9" transform="translate(21.1 5.2) rotate(56.2) scale(0.9)"></use><use href="#k1-leaf" fill="#5F8575" opacity="0.8" transform="translate(35.3 9.2) rotate(-39) scale(0.8)"></use><use href="#k1-leaf" fill="#BFD3C7" opacity="0.8" transform="translate(35.3 9.2) rotate(66) scale(0.8)"></use><use href="#k1-leaf" fill="#7FA592" opacity="0.9" transform="translate(49.8 14) rotate(-18.5) scale(0.8)"></use><use href="#k1-leaf" fill="#9DBBAB" opacity="0.9" transform="translate(49.8 14) rotate(64.7) scale(0.8)"></use><use href="#k1-leaf" fill="#9DBBAB" opacity="0.9" transform="translate(64.8 19.8) rotate(-35.1) scale(0.6)"></use><use href="#k1-leaf" fill="#7FA592" opacity="0.8" transform="translate(64.8 19.8) rotate(81.5) scale(0.7)"></use><use href="#k1-leaf" fill="#9DBBAB" opacity="1" transform="translate(80.2 26.4) rotate(-33) scale(0.5)"></use><use href="#k1-leaf" fill="#5F8575" opacity="0.9" transform="translate(80.2 26.4) rotate(70) scale(0.6)"></use><use href="#k1-leaf" fill="#9DBBAB" transform="translate(96 34) rotate(26.6) scale(0.7)"></use></g></svg></div>
+<div style="position: relative; display: flex; flex-direction: column; gap: 14px; align-items: center; padding: 20px 28px 0">
+<p class="ar" dir="rtl" lang="ar" style="font-size: 27px">جَزَاكُمُ اللّٰهُ خَيْرًا</p>
+<p class="disp" style="font-size: 35px">Jazakumullahu Khairan</p>
+<p class="txt" style="color: #3B2F2C">Atas kehadiran dan doa restunya, kami ucapkan terima kasih.</p>
+<p style="margin: 4px 0 0; padding: 10px 18px; border-radius: 16px; background: #6B5120; border: 1.5px solid #B8923F; font-family: 'Allura', cursive; font-size: 24px; line-height: 1.35; color: #FFFFFF">Wassalamu’alaikum Warahmatullahi Wabarakatuh</p>
+<svg width="190" height="16" viewBox="0 0 190 16" aria-hidden="true" style="display:block;margin:0 auto"><path d="M4 8 H78" stroke="#8A6A2C" stroke-width="1.3" stroke-linecap="round"></path><path d="M112 8 H186" stroke="#8A6A2C" stroke-width="1.3" stroke-linecap="round"></path><path d="M95 1 L101 8 L95 15 L89 8Z" fill="#B8923F"></path><path d="M82 8 l6 0 M102 8 l6 0" stroke="#8A6A2C" stroke-width="1.3"></path></svg>
+<p style="margin: 0; font-size: 14px; color: #3B2F2C">Kami yang berbahagia,</p>
+<p class="rv" style="margin: 0; padding: 12px 22px; border-radius: 999px; background: #EBD3C8; font-size: 15px; font-weight: 800; color: #3B2F2C">Keluarga Besar<br>Rian &amp; Amira</p>
+</div>
+<div style="position: relative; height: 44px"></div>
+<div style="position: relative; background: #6B5120; padding: 16px 24px; display: flex; align-items: center; justify-content: center; gap: 8px">
+<svg width="22" height="22" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#3A5A86"></rect><text x="31" y="45" text-anchor="middle" font-family="Nunito" font-weight="800" font-size="36" fill="#FFFFFF">n</text><path d="M47 13 l2.2 5.8 5.8 2.2 -5.8 2.2 -2.2 5.8 -2.2 -5.8 -5.8 -2.2 5.8 -2.2z" fill="#EBD29A"></path></svg>
+<span style="font-size: 13px; color: #EBD3C8">Dibuat dengan <b style="color: #FFFFFF">Navija Undangan</b></span>
+</div>
+</section>
+<div class="{{bnavCls}}">
+<button class="{{musicCls}}" onClick="{{toggleMusic}}" aria-label="{{musicLabel}}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V6l11-2v12M9 18a3 3 0 11-6 0 3 3 0 016 0zM20 16a3 3 0 11-6 0 3 3 0 016 0z"></path></svg></button>
+<nav class="k1-bnav" aria-label="Menu undangan"><button class="{{tab_mempelai}}" onClick="{{go_mempelai}}"><span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 019.5 4a8 8 0 1010.5 10.5z"></path></svg></span>Mempelai</button><button class="{{tab_acara}}" onClick="{{go_acara}}"><span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16v14H4zM4 10h16M8 3v4M16 3v4"></path></svg></span>Acara</button><button class="{{tab_lokasi}}" onClick="{{go_lokasi}}"><span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.5-7-11a7 7 0 0114 0c0 4.5-7 11-7 11zM12 12.5a2.5 2.5 0 100-5 2.5 2.5 0 000 5z"></path></svg></span>Lokasi</button><button class="{{tab_galeri}}" onClick="{{go_galeri}}"><span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h18v14H3zM3 16l5-5 4 4 3-3 6 6"></path></svg></span>Galeri</button><button class="{{tab_ucapan}}" onClick="{{go_ucapan}}"><span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H8l-4 4z"></path></svg></span>Doa</button></nav>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":7000}}'>
+class Component extends DCLogic {
+  constructor(props) { super(props); this.state = { hadir: 'ya', jumlah: 2, copied: false, music: false, opened: false, tab: 'mempelai', now: Date.now() }; }
+  componentDidMount() {
+    this.timer = setInterval(() => this.setState({ now: Date.now() }), 1000);
+    try {
+      this.io = new IntersectionObserver((entries) => {
+        entries.forEach((e) => { if (e.isIntersecting && this.state.opened) this.setState({ tab: e.target.id.replace('k1-', '') }); });
+      }, { rootMargin: '-45% 0px -50% 0px' });
+      ['mempelai', 'acara', 'lokasi', 'galeri', 'ucapan'].forEach((k) => { const el = document.getElementById('k1-' + k); if (el) this.io.observe(el); });
+    } catch (e) {}
+  }
+  componentWillUnmount() { clearInterval(this.timer); clearTimeout(this.goTimer); if (this.io) this.io.disconnect(); }
+  go(k) { this.setState({ tab: k }); try { const el = document.getElementById('k1-' + k); if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e) {} }
+  renderVals() {
+    const target = Date.UTC(2027, 0, 17, 2, 0, 0);
+    let diff = Math.max(0, Math.floor((target - this.state.now) / 1000));
+    const d = Math.floor(diff / 86400); diff -= d * 86400;
+    const h = Math.floor(diff / 3600); diff -= h * 3600;
+    const m = Math.floor(diff / 60); const s = diff - m * 60;
+    const pad = (n) => String(n).padStart(2, '0');
+    const pill = 'min-height: 48px; border-radius: 16px; font-family: inherit; font-size: 14px; font-weight: 800; cursor: pointer; ';
+    const on = pill + 'background: #7A5F28; color: #FFFFFF; border: 1.5px solid #7A5F28;';
+    const off = pill + 'background: #FFFFFF; color: #3B2F2C; border: 1.5px solid #E6D5CC;';
+    // Fitur opsional yang dipilih klien saat mengisi data. false = bagian disembunyikan.
+    const fitur = { kado: true };
+    const lokasi = { place: 'Kediaman Mempelai Wanita', addr: 'Bandung, Jawa Barat' };
+    return {
+      cd: { d: d, h: pad(h), m: pad(m), s: pad(s) },
+      events: [
+        Object.assign({ name: 'Acara Lamaran', date: 'Minggu, 17 Januari 2027', time: '09.00 WIB – selesai' }, lokasi)
+      ],
+      rsvpCount: 64,
+      hadirStyle: this.state.hadir === 'ya' ? on : off,
+      tidakStyle: this.state.hadir === 'tidak' ? on : off,
+      jumlahWrap: this.state.hadir === 'ya' ? '' : 'display: none',
+      jumlah: this.state.jumlah,
+      pickHadir: () => this.setState({ hadir: 'ya' }),
+      pickTidak: () => this.setState({ hadir: 'tidak' }),
+      minus: () => this.setState({ jumlah: Math.max(1, this.state.jumlah - 1) }),
+      plus: () => this.setState({ jumlah: Math.min(5, this.state.jumlah + 1) }),
+      copy: () => this.setState({ copied: true }),
+      copyLabel: this.state.copied ? 'Nomor disalin ✓' : 'Salin nomor rekening',
+      toggleMusic: () => this.setState({ music: !this.state.music }),
+      musicCls: this.state.music ? 'k1-music on' : 'k1-music',
+      musicLabel: this.state.music ? 'Matikan musik' : 'Putar musik',
+      kadoStyle: fitur.kado ? '' : 'display: none',
+      coverCls: this.state.opened ? 'k1-cv open' : 'k1-cv',
+      bnavCls: this.state.opened ? 'k1-bwrap show' : 'k1-bwrap',
+      tab_mempelai: this.state.tab === 'mempelai' ? 'on' : '',
+      tab_acara: this.state.tab === 'acara' ? 'on' : '',
+      tab_lokasi: this.state.tab === 'lokasi' ? 'on' : '',
+      tab_galeri: this.state.tab === 'galeri' ? 'on' : '',
+      tab_ucapan: this.state.tab === 'ucapan' ? 'on' : '',
+      go_mempelai: () => this.go('mempelai'),
+      go_acara: () => this.go('acara'),
+      go_lokasi: () => this.go('lokasi'),
+      go_galeri: () => this.go('galeri'),
+      go_ucapan: () => this.go('ucapan'),
+      openLabel: this.state.opened ? 'Tutup (pratinjau)' : 'Buka Undangan',
+      toggleOpen: () => {
+        const opening = !this.state.opened;
+        this.setState({ opened: opening, music: opening });
+        clearTimeout(this.goTimer);
+        if (opening) this.goTimer = setTimeout(() => { try { const el = document.getElementById('k1-doa'); if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e) {} }, 1400);
+      },
+      wishes: [
+        { i: 'NH', n: 'Nurul Hidayah', t: 'Bandung', m: 'Barakallahu lakuma wa baraka alaikuma. Semoga lancar sampai hari bahagia.' },
+        { i: 'AS', n: 'Agus Salim', t: 'Depok', m: 'Selamat Rian dan Amira! Semoga dimudahkan dan dilancarkan semuanya.' },
+        { i: 'DW', n: 'Dewi Wulandari', t: 'Bekasi', m: 'Masya Allah, ikut bahagia. Semoga segera sampai ke pelaminan.' }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>

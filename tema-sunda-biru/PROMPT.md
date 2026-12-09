@@ -1,9 +1,5 @@
 # Prompt: Implementasi Tema "Sunda Biru" — Navija Undangan
 
-> Tempel seluruh isi file ini ke AI coding (misalnya Claude Code) di root project Laravel. Folder `referensi/` dan `assets/` dari paket ini taruh di root project juga.
-
----
-
 ## Konteks project
 
 Kamu membantu saya membangun **Navija Undangan** (undangan.navija.id), aplikasi web undangan digital (pernikahan, aqiqah, khitan, lamaran, syukuran).
@@ -13,15 +9,30 @@ Kamu membantu saya membangun **Navija Undangan** (undangan.navija.id), aplikasi 
 - **Larangan warna:** jangan pakai ungu di mana pun.
 - Undangan dibuka publik lewat URL seperti `/u/{slug}?to=Nama+Tamu`.
 
+## Langkah 0: ambil bahan desain (kerjakan dulu)
+
+Semua bahan desain ada di repo GitHub publik **https://github.com/ujangwahyudi141/undangan-navija-template**, folder `tema-sunda-biru/`. Ambil sendiri dari terminal di root project Laravel:
+
+    git clone --depth 1 https://github.com/ujangwahyudi141/undangan-navija-template /tmp/navija-template
+    mkdir -p referensi/sunda-biru public/themes/sunda-biru
+    cp -r /tmp/navija-template/tema-sunda-biru/referensi/. referensi/sunda-biru/
+    cp -r /tmp/navija-template/tema-sunda-biru/assets/. public/themes/sunda-biru/
+    rm -rf /tmp/navija-template
+
+Tambahkan `referensi/` ke `.gitignore`. Folder ini cuma bahan acuan, bukan bagian aplikasi.
+
+Kalau clone gagal (misalnya repo sudah dijadikan private), berhenti dan minta saya menjalankan `gh auth login` dulu. Jangan menebak desain tanpa file referensi.
+
+Setelah langkah ini, **baca dan lihat dulu** semua file di `referensi/sunda-biru/` (termasuk screenshot PNG) sebelum menulis kode.
+
 ## Tugas
 
 Implementasikan **tema undangan "Sunda Biru"** sebagai tema pertama, sesuai desain berikut.
 
-- **Link desain:** https://claude.ai/artifact/4zrGocqDCT4neCRyH1pEm9 (board "Tema Sunda Biru (HP)").
-  Link ini privat dan hanya bisa dibuka pemiliknya. Jadi **acuan utama kamu adalah file di folder `referensi/`.**
-- `referensi/tema-sunda-biru.dc.html`: sumber desain lengkap (markup, CSS, animasi, logika). Formatnya bukan HTML biasa, lihat bagian "Cara membaca file referensi".
-- `referensi/screenshot-*.png`: tampilan yang harus dicapai (cover tertutup, setelah dibuka, versi foto prewedding, navigasi bawah, halaman penuh).
-- `assets/`: gambar tema.
+- **Link desain (untuk saya, privat):** https://claude.ai/artifact/4zrGocqDCT4neCRyH1pEm9. Kamu tidak bisa membukanya, jadi **acuan kamu adalah file hasil Langkah 0.**
+- `referensi/sunda-biru/tema-sunda-biru.dc.html`: sumber desain lengkap (markup, CSS, animasi, logika). Formatnya bukan HTML biasa, lihat bagian "Cara membaca file referensi".
+- `referensi/sunda-biru/screenshot-*.png`: tampilan yang harus dicapai (cover tertutup, setelah dibuka, versi foto prewedding, navigasi bawah, halaman penuh).
+- `public/themes/sunda-biru/`: gambar tema.
   - `pengantin-pria.webp`, `pengantin-wanita.webp`: ilustrasi kartun default.
   - `bunga-band.webp`: rangkaian bunga di bawah cover dan penutup.
 
@@ -36,9 +47,9 @@ File itu dibuat dengan alat desain. Terjemahkan sintaksnya ke Laravel:
 | `onClick="{{fungsi}}"` | `@click` (Alpine) atau `wire:click` (Livewire) |
 | `class Component extends DCLogic { ... }` di `<script>` | logika Alpine.js (`x-data`) dan/atau komponen Livewire |
 | `<helmet><style>...</style></helmet>` | file CSS tema (`resources/css/themes/sunda-biru.css`) |
-| `src="/_blob/9453da27..."` | `assets/pengantin-pria.webp` |
-| `src="/_blob/9b271666..."` | `assets/pengantin-wanita.webp` |
-| `src="/_blob/446da4e3..."` | `assets/bunga-band.webp` |
+| `src="/_blob/9453da27..."` | `/themes/sunda-biru/pengantin-pria.webp` |
+| `src="/_blob/9b271666..."` | `/themes/sunda-biru/pengantin-wanita.webp` |
+| `src="/_blob/446da4e3..."` | `/themes/sunda-biru/bunga-band.webp` |
 | `data-props='{"$preview":...}'` | abaikan (hanya untuk pratinjau desain) |
 
 **Salin persis** semua SVG inline: gapura, motif kawung, ikon, pembatas, awan, ronce melati. Salin juga semua `@keyframes` dan nilai warna. Jangan ganti dengan library ikon atau gambar lain.
@@ -138,7 +149,7 @@ Isi seeder dengan data contoh dari referensi:
 
 ## Kriteria selesai
 
-- [ ] Tampilan di lebar 390 px cocok dengan `referensi/screenshot-*.png` (warna, posisi, font, ornamen).
+- [ ] Tampilan di lebar 390 px cocok dengan `referensi/sunda-biru/screenshot-*.png` (warna, posisi, font, ornamen).
 - [ ] Alur: cover terkunci → klik Buka → musik main → meluncur ke ayat → navigasi bawah muncul dan aktif mengikuti scroll.
 - [ ] Fallback foto berfungsi untuk 4 kombinasi: ada/tidak prewed × ada/tidak foto mempelai.
 - [ ] RSVP dan ucapan tersimpan, tampil, dan terkena rate limit.

@@ -17,11 +17,13 @@ Bahan desain ada di repo GitHub publik **https://github.com/ujangwahyudi141/unda
     git clone --depth 1 https://github.com/ujangwahyudi141/undangan-navija-template /tmp/navija-template
     mkdir -p referensi/aqiqah-mihrab-sage
     cp -r /tmp/navija-template/tema-aqiqah-mihrab-sage/referensi/. referensi/aqiqah-mihrab-sage/
+    mkdir -p public/themes/aqiqah-mihrab-sage
+    cp -r /tmp/navija-template/tema-aqiqah-mihrab-sage/assets/. public/themes/aqiqah-mihrab-sage/
     rm -rf /tmp/navija-template
 
 Pastikan `referensi/` ada di `.gitignore`. Folder ini cuma bahan acuan, bukan bagian aplikasi.
 
-Tema ini **tidak punya file gambar**. Semua ornamen (mihrab, lentera, bintang, ilustrasi bayi, daun) berupa SVG inline di file referensi.
+Tema ini cuma punya **satu file gambar**: `public/themes/aqiqah-mihrab-sage/bayi-kartun.webp` (ilustrasi kartun bayi, fallback kalau klien tidak upload foto). Semua ornamen lain (mihrab, lentera, bintang, daun) berupa SVG inline di file referensi.
 
 Kalau clone gagal (misalnya repo sudah dijadikan private), berhenti dan minta saya menjalankan `gh auth login` dulu. Jangan menebak desain tanpa file referensi.
 
@@ -37,6 +39,7 @@ Implementasikan **tema aqiqah "Mihrab Sage"** (slug `aqiqah-mihrab-sage`, jenis 
   - `referensi/aqiqah-mihrab-sage/screenshot-cover-tertutup-dan-dibuka.png`
   - `referensi/aqiqah-mihrab-sage/screenshot-halaman-penuh.png`: fitur kado aktif.
   - `referensi/aqiqah-mihrab-sage/screenshot-halaman-penuh-tanpa-kado.png`: fitur kado nonaktif.
+- **Aset:** `public/themes/aqiqah-mihrab-sage/bayi-kartun.webp`.
 
 ## 4. Cara membaca file referensi (`.dc.html`)
 
@@ -50,9 +53,10 @@ File itu dibuat dengan alat desain. Terjemahkan sintaksnya ke Laravel:
 | `class Component extends DCLogic { ... }` di `<script>` | logika Alpine.js (`x-data`) dan/atau komponen Livewire |
 | `<helmet><style>...</style></helmet>` | file CSS tema `resources/css/themes/aqiqah-mihrab-sage.css` |
 | `style="{{kadoStyle}}"` dan sejenisnya | `@if` di Blade (jangan render bagiannya sama sekali kalau nonaktif) |
+| `/_blob/29d9de495c3d0e23764ff310bc0f8b7f` | `asset('themes/aqiqah-mihrab-sage/bayi-kartun.webp')` |
 | `data-props='{"$preview":...}'` | abaikan (hanya untuk pratinjau desain) |
 
-**Salin persis** semua SVG inline (blok `<defs>`, mihrab, lentera, bintang, ilustrasi bayi, daun eucalyptus, deretan lengkung serambi, pembatas), semua `@keyframes`, dan nilai warna. Jangan ganti dengan library ikon atau gambar lain.
+**Salin persis** semua SVG inline (blok `<defs>`, mihrab, lentera, bintang, daun eucalyptus, deretan lengkung serambi, pembatas), semua `@keyframes`, dan nilai warna. Jangan ganti dengan library ikon atau gambar lain.
 
 Semua class dan id berawalan `a1-`. Pertahankan awalan itu supaya tidak bentrok dengan tema lain.
 
@@ -73,7 +77,7 @@ Semua class dan id berawalan `a1-`. Pertahankan awalan itu supaya tidak bentrok 
 1. **Cover** (tinggi 860 px, bukan section ber-id):
    - Bingkai lengkung mihrab hijau dengan pola bintang delapan emas, bulan sabit dan bintang di puncak.
    - Tiga lentera menggantung, bintang berkelip.
-   - Ilustrasi bayi tidur di bulan sabit (atau foto bayi).
+   - Foto bayi (atau kartun bayi bawaan) dalam bingkai lengkung putih bergaris emas.
    - Teks: "مَا شَاءَ اللّٰهُ تَبَارَكَ اللّٰهُ", "Tasyakuran Aqiqah", nama bayi, tanggal.
    - Daun eucalyptus + baby's breath, kartu "Kepada Yth." berisi nama tamu, tombol **Buka Undangan**.
 2. **Doa** (`id="a1-doa"`, hijau hutan): doa perlindungan untuk anak (HR. Bukhari), Arab dan terjemahan.
@@ -101,12 +105,11 @@ Pemisah antarbagian berupa deretan lengkung kecil ala serambi masjid (SVG `arcad
 2. **Animasi terus-menerus:**
    - Lentera bergoyang (`a1-swing`, 4 detik) dengan cahaya berdenyut (`a1-glowp`, 3 detik).
    - Bintang berkelip (`a1-tw`, 2,6 detik, delay berbeda-beda).
-   - Bayi melayang naik-turun (`a1-float`, 5 detik), "z z" naik memudar.
    - Daun bergoyang (`a1-breeze`, 8 detik), tombol Buka berdenyut.
 3. **Kunci scroll di cover:** sebelum "Buka Undangan" diklik, `body` di-`overflow: hidden`, navigasi bawah dan tombol musik belum tampil.
 4. **Klik "Buka Undangan"**, berurutan:
    - Lepas kunci scroll.
-   - Tambah class `open` di cover: bagian dalam mihrab jadi terang keemasan (`.a1-light` opacity 0 → 0,85 dalam 1,6 detik), lentera dan bintang berdenyut lebih cepat (1,4 dan 1,2 detik). Versi foto: foto membesar pelan (scale 1,08 dalam 6 detik).
+   - Tambah class `open` di cover: bagian dalam mihrab jadi terang keemasan (`.a1-light` opacity 0 → 0,85 dalam 1,6 detik), lentera dan bintang berdenyut lebih cepat (1,4 dan 1,2 detik), foto/kartun bayi membesar pelan (scale 1,08 dalam 6 detik).
    - Putar musik latar (mulai di event klik, supaya lolos autoplay policy).
    - Setelah **1,4 detik**, `scrollIntoView({behavior:'smooth'})` ke `#a1-doa`.
    - Navigasi bawah naik (delay 1 detik), lalu tombol musik muncul di kanan bawah (delay 1,3 detik).
@@ -125,7 +128,7 @@ Pemisah antarbagian berupa deretan lengkung kecil ala serambi masjid (SVG `arcad
 
 - **Foto bayi** (`foto_bayi`, opsional):
   - Kalau ada: tampil di cover dalam bingkai lengkung putih bergaris emas (`.a1-foto`), dan di bagian Si Kecil di dalam bingkai mihrab (di-clip bentuk mihrab).
-  - Kalau kosong: tampilkan **ilustrasi bayi SVG** bawaan tema di kedua tempat.
+  - Kalau kosong: pakai **`bayi-kartun.webp`** bawaan tema di kedua tempat, dengan bingkai yang sama. `alt` diganti jadi "Ilustrasi bayi tidur berbedong putih dan berpeci".
   - Upload: validasi `image|mimes:jpg,jpeg,png,webp|max:5120`, konversi ke WebP sisi terpanjang 1200 px, buang EXIF, nama file acak.
 - **Fitur Kado/Amplop digital** (`fitur_kado`, boolean, **dipilih klien saat mengisi data**, default `true`):
   - `true`: bagian 8 "Kado untuk Si Kecil" tampil.
@@ -158,7 +161,7 @@ Sesuaikan dengan skema yang sudah ada. Usulan:
 ## 9. Struktur kode
 
 - `resources/views/themes/aqiqah-mihrab-sage/index.blade.php`, dipecah jadi partial per bagian (`cover`, `doa`, `bayi`, `hitung-mundur`, `acara`, `galeri`, `rsvp`, `kado`, `ucapan`, `penutup`).
-- SVG besar (defs, mihrab, lentera, ilustrasi bayi, daun) jadi partial Blade sendiri di `themes/aqiqah-mihrab-sage/svg/`.
+- SVG besar (defs, mihrab, lentera, daun) jadi partial Blade sendiri di `themes/aqiqah-mihrab-sage/svg/`.
 - `resources/css/themes/aqiqah-mihrab-sage.css` dan `resources/js/themes/aqiqah-mihrab-sage.js` lewat Vite.
 - Komponen bersama antar-tema (buat kalau belum ada, pakai ulang kalau sudah):
   - `<x-invitation.bottom-nav>`: daftar menu dan warna lewat props/CSS variables.
@@ -179,7 +182,7 @@ Sesuaikan dengan skema yang sudah ada. Usulan:
 - [ ] Tampilan di lebar 390 px cocok dengan screenshot di `referensi/aqiqah-mihrab-sage/` (warna, posisi, font, ornamen, animasi).
 - [ ] Alur: cover terkunci → klik Buka → mihrab menyala, musik main → meluncur ke doa → navigasi bawah muncul dan aktif mengikuti scroll.
 - [ ] Undangan dengan `fitur_kado = false` cocok dengan `screenshot-halaman-penuh-tanpa-kado.png`, dan HTML-nya tidak memuat nomor rekening.
-- [ ] Fallback foto bayi berfungsi (ada foto / tanpa foto), teks Putra/Putri mengikuti jenis kelamin.
+- [ ] Fallback foto bayi berfungsi (ada foto / tanpa foto → `bayi-kartun.webp`), teks Putra/Putri mengikuti jenis kelamin.
 - [ ] RSVP dan doa tamu tersimpan, tampil, dan terkena rate limit.
 - [ ] Lighthouse mobile: Performance ≥ 85, Accessibility ≥ 90.
 - [ ] Tidak ada warna ungu, dan tidak ada error di console.
